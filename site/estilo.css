@@ -222,3 +222,28 @@ h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-hei
   .passos .cartao { padding: 20px; }
 }
 .pagina { overflow-x: clip; }
+
+/* ---- Convite: acesso antecipado ---- */
+:root { --noite: #2F4034; --noite-2: #3F5643; --ouro: #EBCB84; --creme: #FBF3E2; }
+.emblema { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 7px 16px; border-radius: 999px; background: var(--noite); color: var(--ouro); border: 1px solid color-mix(in srgb, var(--ouro) 55%, transparent); font-size: 13px; line-height: 1.4; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.convite p.emblema { margin: 24px 0 0; color: var(--ouro); font-size: 13px; }
+.nota-convite { margin: 12px 0 0; font-size: 15px; color: var(--suave); }
+.bilhete { margin: 8px 0 32px; border-radius: 28px; overflow: hidden; color: var(--creme); text-align: center; background: radial-gradient(120% 90% at 50% 0%, var(--noite-2), var(--noite) 70%); box-shadow: 0 28px 50px -30px rgba(31, 45, 35, 0.8); }
+.bilhete-corpo { padding: 40px 32px 28px; }
+.bilhete-selo { margin: 0 0 12px; color: var(--ouro); font-size: 13px; font-weight: 700; letter-spacing: 0.34em; text-transform: uppercase; }
+.bilhete h2 { margin: 0 0 14px; font-size: clamp(28px, 4.6vw, 42px); }
+.bilhete-corpo p:last-child { max-width: 52ch; margin: 0 auto; opacity: 0.88; }
+.bilhete-canhoto { position: relative; padding: 32px 32px 28px; border-top: 2px dashed color-mix(in srgb, var(--ouro) 55%, transparent); }
+.bilhete-canhoto::before, .bilhete-canhoto::after { content: ""; position: absolute; top: -15px; width: 28px; height: 28px; border-radius: 50%; background: var(--fundo); }
+.bilhete-canhoto::before { left: -14px; }
+.bilhete-canhoto::after { right: -14px; }
+.bilhete .numero { color: var(--ouro); border: 1px solid var(--ouro); }
+.selo-ouro { background: var(--ouro); color: #2B2410; }
+.bilhete-nota { margin: 16px auto 0; max-width: 52ch; font-size: 14px; opacity: 0.75; }
+@media (max-width: 760px) {
+  .abertura .emblema, .convite p.emblema { font-size: 11px; letter-spacing: 0.06em; padding: 7px 12px; }
+  .nota-convite { text-align: center; }
+  .bilhete-corpo { padding: 32px 20px 24px; }
+  .bilhete-canhoto { padding: 28px 20px 24px; }
+  .bilhete .selo-grande { display: flex; width: 100%; }
+}
