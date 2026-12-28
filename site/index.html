@@ -3,22 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Amamenta — amamentação, leite ordenhado e o primeiro ano do bebê</title>
-<meta name="description" content="Cronômetro de amamentação, leite ordenhado e estoque, sonecas, fraldas, curvas da OMS, saltos de desenvolvimento, introdução alimentar e um guia do primeiro ano do bebê, mês a mês. Sem anúncios, para Android.">
+<title>Amamenta: da gravidez ao primeiro ano do bebê</title>
+<meta name="description" content="Amamentação, leite ordenhado, sono, fraldas, vacinas, febre, curvas da OMS, introdução alimentar e um guia do primeiro ano, mês a mês. E a gravidez semana a semana, com enxoval, plano de parto e contrações. Sem anúncios, para Android.">
 <meta name="theme-color" content="#FBF7F0">
 <meta property="og:title" content="Amamenta">
-<meta property="og:description" content="Amamentação, leite ordenhado, crescimento, saltos de desenvolvimento, introdução alimentar e um guia do primeiro ano do bebê. Sem anúncios.">
+<meta property="og:description" content="Da barriga ao primeiro ano: gravidez, amamentação, sono, leite, saúde e memórias do bebê. Sem anúncios.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:image" content="telas/cronometro.webp">
+<meta property="og:url" content="https://amamenta.app.br/">
+<meta property="og:image" content="https://amamenta.app.br/telas/mamada.webp">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<div class="pagina">
+<div class="pagina larga">
   <header class="topo">
     <a class="marca" href="./"><img src="icone.svg" alt="">Amamenta</a>
-    <nav><a class="selo selo-pequeno" href="baixar.html">Meu convite</a></nav>
+    <nav><a href="esperando.html">Gravidez</a><a class="selo selo-pequeno" href="baixar.html">Meu convite</a></nav>
   </header>
 
   <main>
@@ -26,7 +27,7 @@
       <div>
         <p class="emblema"><span aria-hidden="true">✦</span> Acesso antecipado · Primeiras famílias</p>
         <h1>Amamentar já cansa. Anotar não precisa.</h1>
-        <p class="lead">Um toque para começar a mamada, o lado certo para a próxima e o aviso na hora de mamar de novo. E tem mais: leite ordenhado, crescimento e um guia do que o seu bebê aprende a cada mês.</p>
+        <p class="lead">Um toque para começar a mamada e o lado certo para a próxima. Sono, leite, fraldas e saúde do bebê no mesmo lugar, do primeiro dia ao primeiro ano.</p>
         <a class="selo selo-grande selo-convite" href="baixar.html">Quero meu acesso antecipado</a>
         <p class="nota-convite">Você usa antes de o app abrir para todo mundo. Pela Google Play, em uns 2 minutos.</p>
         <ul class="garantias">
@@ -35,9 +36,57 @@
           <li>Funciona sem internet</li>
         </ul>
       </div>
-      <figure class="celular">
-        <img src="telas/cronometro.webp" width="540" height="1200" alt="Tela do Amamenta com uma mamada em andamento no seio direito, com os botões trocar lado, pausar e parar e salvar">
-      </figure>
+      <div class="leque">
+        <figure class="celular"><img src="telas/mamada.webp" width="540" height="1200" alt="Tela do Amamenta com uma mamada em andamento no seio esquerdo, com os botões de trocar de lado, pausar e parar"></figure>
+        <figure class="celular"><img src="telas/noite.webp" width="540" height="1200" alt="O Amamenta no tema escuro, às 3h09 da madrugada, com a mamada no seio direito"></figure>
+        <figure class="celular"><img src="telas/hoje.webp" width="540" height="1200" alt="Tela Hoje do Amamenta, com há quanto tempo a bebê mamou, dormiu e trocou a fralda"></figure>
+      </div>
+    </section>
+
+    <section class="portas" aria-label="Em que fase você está">
+      <a class="porta p-lavanda" href="esperando.html">
+        <img src="arte/consulta.webp" width="640" height="464" alt="">
+        <div>
+          <h2>Esperando o bebê</h2>
+          <p>Semana a semana, pré-natal, enxoval, plano de parto e contrações.</p>
+          <p class="ir">Ver a gravidez</p>
+        </div>
+      </a>
+      <a class="porta p-terracota" href="#amamentacao">
+        <img src="arte/mamar.webp" width="640" height="464" alt="">
+        <div>
+          <h2>Já com o bebê</h2>
+          <p>Amamentação, sono, leite ordenhado, saúde e o primeiro ano mês a mês.</p>
+          <p class="ir">Ver a amamentação</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="bloco" id="amamentacao">
+      <h2 class="titulo">Da mamada das três à das onze</h2>
+      <p class="apoio">Uma manhã comum, com o app na mão. Quase tudo é um toque.</p>
+      <div class="dia" tabindex="0" aria-label="Uma manhã com o Amamenta">
+        <ol>
+          <li><time>03:09</time><figure class="celular"><img src="telas/noite.webp" width="540" height="1200" loading="lazy" alt="Mamada no seio direito, com a tela escura"></figure><p><strong>Mamou, no escuro</strong>O seio da vez já vem marcado, e a tela escurece com o quarto.</p></li>
+          <li><time>04:47</time><figure class="celular"><img src="telas/dormindo.webp" width="540" height="1200" loading="lazy" alt="A bebê dormindo há 1 hora e 37 minutos, com o arco da noite"></figure><p><strong>Dormiu</strong>O tempo corre no alto da tela, mesmo com o app fechado.</p></li>
+          <li><time>06:38</time><figure class="celular"><img src="telas/acordou.webp" width="540" height="1200" loading="lazy" alt="As perguntas de quando a bebê acorda: o humor e o que acordou"></figure><p><strong>Acordou</strong>De que humor? O que acordou? Dois toques, e vem a hora da próxima soneca.</p></li>
+          <li><time>10:42</time><figure class="celular"><img src="telas/hoje.webp" width="540" height="1200" loading="lazy" alt="A tela Hoje com o resumo da manhã"></figure><p><strong>Como foi a manhã?</strong>Há quanto tempo mamou, dormiu e trocou, numa olhada.</p></li>
+          <li><time>11:02</time><figure class="celular"><img src="telas/mamada.webp" width="540" height="1200" loading="lazy" alt="Mamada no seio esquerdo, com a opção de ajustar o começo"></figure><p><strong>Mamou, do outro lado</strong>Começou antes e esqueceu de marcar? Ajuste a hora.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2 class="titulo">Seis jeitos de amamentar, para achar o de vocês</h2>
+      <p class="apoio">Cada posição vem desenhada, com o passo a passo e quando ela costuma ajudar. Marque as que já testaram.</p>
+      <ul class="jeitos">
+        <li><div class="desenho"><img src="arte/jeito-tradicional.webp" width="540" height="390" loading="lazy" alt="Mãe sentada com o bebê deitado no colo"></div><h3>Tradicional</h3><p>Para o dia a dia, quando vocês já se entenderam.</p></li>
+        <li><div class="desenho"><img src="arte/jeito-cruzada.webp" width="540" height="390" loading="lazy" alt="Mãe segurando o bebê com o braço oposto ao seio"></div><h3>Cruzada</h3><p>Nos primeiros dias, para guiar melhor a pega.</p></li>
+        <li><div class="desenho"><img src="arte/jeito-invertida.webp" width="540" height="390" loading="lazy" alt="Bebê sob o braço da mãe, ao lado do corpo"></div><h3>Invertida</h3><p>Depois da cesárea, sem peso na barriga. Também para gêmeos.</p></li>
+        <li><div class="desenho"><img src="arte/jeito-cavalinho.webp" width="540" height="390" loading="lazy" alt="Bebê sentado na coxa da mãe, de frente para o seio"></div><h3>Cavalinho</h3><p>Quando o leite sai forte ou o bebê é sonolento.</p></li>
+        <li><div class="desenho"><img src="arte/jeito-deitada.webp" width="680" height="250" loading="lazy" alt="Mãe e bebê deitados de lado, frente a frente"></div><h3>Deitada de lado</h3><p>Na madrugada e na recuperação do parto. Deu sono? Bebê de volta ao berço.</p></li>
+        <li><div class="desenho"><img src="arte/jeito-reclinada.webp" width="540" height="311" loading="lazy" alt="Mãe recostada com o bebê de bruços sobre o peito"></div><h3>Reclinada</h3><p>Para os primeiros dias e para a mãe cansada.</p></li>
+      </ul>
     </section>
 
     <section class="bilhete" aria-labelledby="bilhete-titulo">
@@ -57,199 +106,154 @@
       </div>
     </section>
 
-    <section class="destaque">
-      <figure class="celular">
-        <img src="telas/noite-mamada.webp" width="540" height="1200" loading="lazy" alt="O Amamenta no tema escuro, de madrugada, mostrando a última mamada, o seio marcado como último e a hora da próxima">
-      </figure>
+    <section class="destaque" id="leite">
+      <figure class="celular"><img src="telas/frascos.webp" width="540" height="1200" loading="lazy" alt="Estoque de leite no Amamenta: frascos numerados na geladeira e no freezer, com a lua no leite da noite e até quando cada um vale"></figure>
       <div>
-        <p class="sobretitulo">Feito para as 3 da manhã</p>
-        <h2>Meio dormindo, você ainda sabe qual seio é a vez</h2>
+        <h2>O leite ordenhado, frasco a frasco</h2>
         <ul class="beneficios">
-          <li>O seio em que a última mamada terminou aparece marcado. Começar no outro é um toque só.</li>
-          <li>O cronômetro continua com o app fechado: na notificação ou num relógio pequeno por cima dos outros apps.</li>
-          <li>Um lembrete avisa a hora da próxima mamada, de 3 em 3 horas ou no intervalo que você escolher.</li>
-          <li>Com o quarto escuro, o app escurece sozinho para não acordar ninguém.</li>
+          <li>Anote a ordenha de cada seio e para onde o leite foi: geladeira, freezer ou uso na hora.</li>
+          <li>O app diz qual frasco usar primeiro e até quando cada um vale, pela norma brasileira ou pela americana.</li>
+          <li>O leite da noite ganha uma lua, para ser oferecido à noite.</li>
+          <li>Ofereceu no copinho ou na mamadeira? O frasco sai do estoque, e a oferta conta como mamada.</li>
+          <li>Cada frasco ganha um número grande, para copiar no vidro. <span class="em-breve">Na próxima atualização</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="destaque invertido">
+    <section class="destaque invertido" id="sono">
       <div class="duplo">
-        <figure class="celular">
-          <img src="telas/sono-dormindo.webp" width="540" height="1200" loading="lazy" alt="Bloco do Sono do Amamenta no topo da tela inicial, com o bebê dormindo há 43 minutos, o arco do dia com as sonecas e a hora da próxima">
-        </figure>
-        <figure class="celular">
-          <img src="telas/sono-leituras.webp" width="540" height="1200" loading="lazy" alt="Tela Sono do Amamenta com a próxima soneca entre 12:15 e 12:45 e a frase: soneca curta, mas acordou bem, tudo certo">
-        </figure>
+        <figure class="celular"><img src="telas/sono-leituras.webp" width="540" height="1200" loading="lazy" alt="Tela Sono do Amamenta com a próxima soneca entre 12:15 e 12:45 e a frase: soneca curta, mas acordou bem, tudo certo"></figure>
+        <figure class="celular"><img src="telas/sono-dia.webp" width="540" height="1200" loading="lazy" alt="O sono dos últimos sete dias no Amamenta, com as noites e as sonecas em barras"></figure>
       </div>
       <div>
-        <p class="sobretitulo">Novo</p>
         <h2>O sono do bebê, explicado em frases simples</h2>
         <ul class="beneficios">
-          <li>Um toque em Dormiu, direto da tela inicial. Enquanto o bebê dorme, o sono fica no topo, com o tempo correndo.</li>
-          <li>Acordou? Mais um toque para o humor e o que acordou o bebê.</li>
-          <li>Sem gráfico difícil: o app diz o ponto certo de pôr para dormir, o que fazer depois de uma soneca curta e quando o dia foi puxado.</li>
-          <li>A hora provável da próxima soneca e do ritual da noite, com aviso no celular, e um resumo pronto para mandar à avó, à babá ou à creche.</li>
+          <li>O ponto certo de pôr para dormir, o que fazer depois de uma soneca curta e quando o dia foi puxado.</li>
+          <li>A hora provável da próxima soneca e do ritual da noite, com aviso no celular.</li>
+          <li>Respostas rápidas para “ela está dormindo o bastante?”, com os números da idade.</li>
+          <li>Um resumo pronto para mandar à avó, à babá ou à creche.</li>
         </ul>
       </div>
     </section>
 
-    <section class="destaque">
-      <div class="duplo">
-        <figure class="celular">
-          <img src="telas/leite.webp" width="540" height="1200" loading="lazy" alt="Cartão Leite ordenhado do Amamenta com frascos na geladeira e no freezer e o aviso de qual usar primeiro">
-        </figure>
-        <figure class="celular">
-          <img src="telas/estoque.webp" width="540" height="1200" loading="lazy" alt="Estoque de leite do Amamenta com cada frasco, a data da ordenha e até quando vale">
-        </figure>
-      </div>
+    <section class="destaque" id="primeiro-ano">
+      <figure class="celular"><img src="telas/jornada.webp" width="540" height="1200" loading="lazy" alt="Aba Jornada do Amamenta, com o capítulo do mês da bebê"></figure>
       <div>
-        <p class="sobretitulo">Para quem ordenha</p>
-        <h2>O leite ordenhado, sem perder a conta</h2>
-        <ul class="beneficios">
-          <li>Registre a ordenha e escolha para onde o leite foi: geladeira, freezer ou uso na hora.</li>
-          <li>Veja o estoque frasco a frasco, com a data e até quando cada um vale.</li>
-          <li>O app avisa qual frasco usar primeiro.</li>
-          <li>Anote o que foi oferecido no copinho, na mamadeira ou na colher.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="destaque invertido">
-      <figure class="celular">
-        <img src="telas/jornada.webp" width="540" height="1200" loading="lazy" alt="Aba Jornada do Amamenta mostrando o capítulo Descobrindo as mãos, de 2 a 3 meses">
-      </figure>
-      <div>
-        <p class="sobretitulo">O primeiro ano, mês a mês</p>
         <h2>Um capítulo novo a cada mesversário</h2>
         <ul class="beneficios">
-          <li>Brincadeiras para a idade, com o passo a passo de cada uma.</li>
-          <li>Cuidados da fase, sono seguro, cólica e as vacinas do calendário.</li>
-          <li>Marcos para observar e um diário com as fotos de cada mês.</li>
-          <li>No mesversário chega a carta do mês: um resumo de tudo o que vocês viveram, para guardar ou mandar para a família.</li>
+          <li>Doze capítulos e a festa de 1 ano, com 72 brincadeiras desenhadas passo a passo.</li>
+          <li>Cuidados da fase, cólica, sono seguro e os marcos para observar com calma.</li>
+          <li>No primeiro mês, um guia de 30 dias para a hora em que mais bate a dúvida.</li>
+          <li>No mesversário, uma festa na tela e a retrospectiva do mês que vocês viveram.</li>
         </ul>
       </div>
     </section>
+    <div class="crescer" tabindex="0" aria-label="Brincadeiras de cada idade">
+      <ol>
+        <li><img src="arte/passo-1.webp" width="580" height="336" loading="lazy" alt=""><span><strong>Chutar a bola</strong>2 a 3 meses</span></li>
+        <li><img src="arte/passo-3.webp" width="580" height="336" loading="lazy" alt=""><span><strong>Dentro e fora</strong>7 a 8 meses</span></li>
+        <li><img src="arte/passo-4.webp" width="580" height="336" loading="lazy" alt=""><span><strong>Posição de gatinho</strong>8 a 9 meses</span></li>
+        <li><img src="arte/passo-5.webp" width="580" height="336" loading="lazy" alt=""><span><strong>Empilhar copos</strong>9 a 10 meses</span></li>
+        <li><img src="arte/passo-6.webp" width="580" height="336" loading="lazy" alt=""><span><strong>Empurrar para andar</strong>10 a 11 meses</span></li>
+        <li><img src="arte/passo-7.webp" width="620" height="336" loading="lazy" alt=""><span><strong>De um apoio ao outro</strong>11 a 12 meses</span></li>
+      </ol>
+    </div>
 
-    <section class="destaque">
-      <figure class="celular">
-        <img src="telas/saltos.webp" width="540" height="1200" loading="lazy" alt="Tela de um salto de desenvolvimento no Amamenta, com a janela estimada para o bebê e o que a pesquisa mostra">
-      </figure>
-      <div>
-        <p class="sobretitulo">Quando o bebê muda do nada</p>
-        <h2>Saltos de desenvolvimento, sem achismo</h2>
-        <ul class="beneficios">
-          <li>Os 10 saltos do método Wonder Weeks, com a janela estimada para o seu bebê.</li>
-          <li>Cada trecho traz uma etiqueta: o que a pesquisa mostra, a ideia do método ou o que muitas famílias relatam.</li>
-          <li>Quando não há base, o app diz "nada específico descrito" em vez de inventar.</li>
-          <li>Prematuros contam pela data prevista do parto.</li>
-        </ul>
+    <section class="bloco">
+      <div class="par">
+        <article class="painel p-lavanda">
+          <h2>Saltos de desenvolvimento, sem achismo</h2>
+          <p>Os 10 saltos do método Wonder Weeks na linha do tempo do seu bebê. Cada trecho diz de onde veio: pesquisa, ideia do método ou relato de famílias.</p>
+          <figure class="celular"><img src="telas/saltos.webp" width="540" height="1200" loading="lazy" alt="Linha do tempo dos saltos de desenvolvimento no Amamenta"></figure>
+        </article>
+        <article class="painel p-salvia">
+          <h2>O crescimento nas curvas da Caderneta</h2>
+          <p>Peso, comprimento e cabeça nas curvas da OMS, as mesmas da Caderneta da Criança.</p>
+          <figure class="celular"><img src="telas/crescimento.webp" width="540" height="1200" loading="lazy" alt="Gráfico de peso para a idade no Amamenta, com as medidas da bebê sobre as curvas da OMS"></figure>
+        </article>
+        <article class="painel inteiro p-terracota" id="saude">
+          <div>
+            <h2>Quando o bebê fica doentinho</h2>
+            <p>A temperatura com o gráfico dos últimos dias e a hora da próxima dose do remédio que o pediatra receitou, com alarme no Relógio do celular.</p>
+            <p>As vacinas até os 4 anos pelo Calendário Nacional, as próximas consultas com aviso na véspera, as dúvidas em letra grande e um PDF pronto para mostrar.</p>
+            <p>O app só anota: não calcula dose nem diz o que dar. Na dúvida, ligue para o pediatra.</p>
+          </div>
+          <div class="duas">
+            <figure class="celular"><img src="telas/saude.webp" width="540" height="1200" loading="lazy" alt="Aba Saúde do Amamenta com a temperatura de agora e a vitamina do dia"></figure>
+            <figure class="celular"><img src="telas/febre.webp" width="540" height="1200" loading="lazy" alt="Gráfico da temperatura no Amamenta, com as doses marcadas"></figure>
+          </div>
+        </article>
+        <article class="painel inteiro p-manteiga" id="comida">
+          <div>
+            <h2>A comida chegou, e o leite continua</h2>
+            <p>A partir dos 6 meses, cada alimento provado vira uma planta na horta do bebê. Recusar também rega.</p>
+            <p>O Prato de hoje dá uma ideia pronta, com o preparo seguro de cada alimento. Texturas, reações e alergênicos ficam anotados e vão no PDF para o pediatra.</p>
+          </div>
+          <div class="duas">
+            <figure class="celular"><img src="telas/comida.webp" width="540" height="1200" loading="lazy" alt="Tela Comida do Amamenta com a última refeição e a horta de alimentos já provados"></figure>
+            <figure class="celular"><img src="telas/prato.webp" width="540" height="1200" loading="lazy" alt="Prato de hoje do Amamenta: canjiquinha, feijão, vagem e frango, com o preparo de cada um"></figure>
+          </div>
+        </article>
+        <article class="painel p-salvia">
+          <p class="em-breve">Chega na próxima atualização</p>
+          <h2>Quantas fraldas ainda tem em casa?</h2>
+          <p>Cada troca anotada desconta do pacote. A estante mostra para quantos dias ainda dá, compara o tamanho entre as marcas e guarda a lista de compras.</p>
+          <figure class="celular"><img src="telas/coisas.webp" width="540" height="1200" loading="lazy" alt="A estante das coisas do bebê no Amamenta, com os pacotes de fralda por tamanho"></figure>
+        </article>
+        <article class="painel p-lavanda">
+          <h2>As fotos e as frases viram um livro</h2>
+          <p>Uma carta por mês, o diário, as primeiras vezes e o álbum. No fim, tudo sai em PDF, com capa e as fotos de vocês.</p>
+          <figure class="celular"><img src="telas/diario.webp" width="540" height="1200" loading="lazy" alt="O diário do primeiro ano no Amamenta, com foto e frase"></figure>
+        </article>
       </div>
     </section>
 
-    <section class="destaque invertido">
-      <figure class="celular">
-        <img src="telas/crescimento.webp" width="540" height="1200" loading="lazy" alt="Gráfico de peso para a idade do Amamenta com as medidas do bebê sobre as curvas da OMS">
-      </figure>
+    <section class="noturno">
       <div>
-        <p class="sobretitulo">Para levar à consulta</p>
-        <h2>O crescimento nas mesmas curvas da Caderneta</h2>
-        <ul class="beneficios">
-          <li>Anote peso, comprimento e cabeça e veja a linha do bebê nas curvas da OMS, as mesmas da Caderneta da Criança.</li>
-          <li>As dúvidas para o pediatra anotadas na hora em que surgem, a lista na consulta em letra grande e as próximas consultas com aviso na véspera.</li>
-          <li>Um relatório em PDF com mamadas, sono, fraldas e saúde do período e as dúvidas no começo, pronto para mostrar ao pediatra.</li>
-          <li>Material educativo, com linguagem simples: avisa o que vale perguntar, nunca dá diagnóstico.</li>
-        </ul>
+        <p class="em-breve">Chega na próxima atualização</p>
+        <h2>E tudo isso começa antes, na barriga</h2>
+        <p>Um bebê em 3D que cresce a cada semana, o pré-natal em ordem, o enxoval na conta certa, o plano de parto e um botão do tamanho da mão para as contrações.</p>
+        <p>Quando ele nasce, um toque em “Chegou!” e o app já é o da primeira mamada.</p>
+        <a class="selo selo-grande selo-ouro" href="esperando.html">Conhecer a gravidez</a>
+      </div>
+      <div class="leque">
+        <figure class="celular"><img src="telas/gravidez-hoje.webp" width="540" height="1200" loading="lazy" alt="A gravidez no Amamenta com 36 semanas e o bebê em 3D, do tamanho de uma mandioca"></figure>
+        <figure class="celular"><img src="telas/gravidez-barriga.webp" width="540" height="1200" loading="lazy" alt="Fotos da barriga em seis semanas diferentes no Amamenta"></figure>
+        <figure class="celular"><img src="telas/contracao.webp" width="540" height="1200" loading="lazy" alt="Uma contração em andamento no Amamenta, com o botão grande Passou"></figure>
       </div>
     </section>
 
-    <section class="destaque">
-      <figure class="celular">
-        <img src="telas/saude.webp" width="540" height="1200" loading="lazy" alt="Aba Saúde do Amamenta com a febre do bebê, a hora da próxima dose do paracetamol e os botões Dei a dose e Alarme">
-      </figure>
+    <section class="destaque" style="border-top: 0" id="familia">
+      <figure class="celular"><img src="telas/drive.webp" width="540" height="1200" loading="lazy" alt="Tela Google Drive do Amamenta, que explica como usar em outro celular e guardar uma cópia de cada dia"></figure>
       <div>
-        <p class="sobretitulo">Novo: quando o bebê fica doentinho</p>
-        <h2>Vacinas, febre e remédios no mesmo lugar</h2>
+        <h2>Um anota, o outro vê</h2>
         <ul class="beneficios">
-          <li>As vacinas até os 4 anos, pelo Calendário Nacional de Vacinação, com o dia em que cada uma foi aplicada.</li>
-          <li>A temperatura com as faixas de febre e o gráfico dos últimos dias, junto com as doses dadas.</li>
-          <li>O remédio que o pediatra receitou mostra a hora da próxima dose e cria um alarme no Relógio do celular.</li>
-          <li>O app só anota: não calcula dose nem diz o que dar. Na dúvida, ligue para o pediatra.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="destaque invertido">
-      <div class="duplo">
-        <figure class="celular">
-          <img src="telas/comida.webp" width="540" height="1200" loading="lazy" alt="Tela Comida do Amamenta com a última refeição e a horta de alimentos já provados">
-        </figure>
-        <figure class="celular">
-          <img src="telas/prato.webp" width="540" height="1200" loading="lazy" alt="Prato de hoje do Amamenta com uma ideia de almoço: canjiquinha, feijão, vagem e frango, com o preparo de cada um">
-        </figure>
-      </div>
-      <div>
-        <p class="sobretitulo">Novo: a partir dos 6 meses</p>
-        <h2>A comida chegou, e o leite continua</h2>
-        <ul class="beneficios">
-          <li>Anote cada refeição, a textura, as reações e o que evitar.</li>
-          <li>A horta do bebê: cada alimento provado vira uma planta que cresce. Recusar também rega.</li>
-          <li>O Prato de hoje dá uma ideia pronta, com o preparo seguro de cada alimento.</li>
-          <li>Alergênicos acompanhados, aulas na Jornada e a alimentação no PDF para o pediatra.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="destaque">
-      <figure class="celular">
-        <img src="telas/drive.webp" width="540" height="1200" loading="lazy" alt="Tela Google Drive do Amamenta explicando como usar em outro celular e guardar uma cópia de cada dia">
-      </figure>
-      <div>
-        <p class="sobretitulo">Novo: sincronização opcional</p>
-        <h2>Em dois celulares, os mesmos registros</h2>
-        <ul class="beneficios">
-          <li>Conecte a mesma conta Google no outro celular: o que um registra, o outro vê.</li>
+          <li>Com a mesma conta Google nos dois celulares, a mamada que um começou aparece no outro, com o tempo correndo.</li>
           <li>Trocou ou perdeu o celular? Conecte a conta no novo e os registros voltam.</li>
-          <li>Uma cópia de cada dia fica guardada, para voltar atrás se precisar.</li>
+          <li>Tem mais de um bebê? Cada um fica com os seus registros, no mesmo app.</li>
           <li>Os dados vão para o seu Drive, nunca para o desenvolvedor. Se não quiser, é só não ligar.</li>
         </ul>
       </div>
     </section>
 
-    <section class="widget-secao">
+    <section class="destaque invertido">
+      <figure class="celular"><img src="telas/widgets.webp" width="540" height="1200" loading="lazy" alt="Os dois widgets do Amamenta na tela inicial do celular: mamada, sono e fralda num, sono do dia no outro"></figure>
       <div>
-        <p class="sobretitulo">Na tela inicial do celular</p>
-        <h2>Mamada e fralda num toque, sem abrir o app</h2>
-        <p>O widget mostra a última mamada, há quanto tempo o bebê acordou e a última fralda. Com a mamada correndo, vira cronômetro. Os botões funcionam com o app fechado.</p>
+        <h2>Na tela do celular, sem abrir o app</h2>
+        <ul class="beneficios">
+          <li>O widget mostra a última mamada, o sono e a fralda. Os botões marcam com o app fechado.</li>
+          <li>O segundo mostra o sono do dia numa barra. Com febre, passa a mostrar a temperatura e a próxima dose.</li>
+          <li>Segure o ícone do app para começar a mamada do outro lado, anotar uma fralda ou uma soneca.</li>
+        </ul>
       </div>
-      <figure class="widget">
-        <img src="telas/widget.webp" width="720" height="667" loading="lazy" alt="Widget do Amamenta na tela inicial com a última mamada, a última soneca, a última fralda e os botões Mamar esquerdo, Mamar direito, Dormiu, Xixi, Cocô e Os dois">
-      </figure>
-    </section>
-
-    <section class="widget-secao">
-      <div>
-        <p class="sobretitulo">Novo: o segundo widget</p>
-        <h2>Sono e cuidados, de relance</h2>
-        <p>O sono do dia numa barra, com a janela certa para a idade e quanto o bebê dormiu em 24 horas. Quando tem febre, o widget mostra a temperatura e a próxima dose de cada remédio, e o botão Dar anota a dose na hora, com Desfazer.</p>
-      </div>
-      <figure class="widget">
-        <img src="telas/widget-sono.webp" width="720" height="576" loading="lazy" alt="Widget Amamenta sono e cuidados com o bebê dormindo desde 14:10, a barra do sono do dia, a temperatura de 38,2 graus e as próximas doses de dipirona e paracetamol com o botão Dar">
-      </figure>
     </section>
 
     <section class="galeria-secao" aria-labelledby="galeria-titulo">
-      <p class="sobretitulo">Para a hora da dúvida</p>
-      <h2 id="galeria-titulo">Guias que acalmam, com ilustrações</h2>
+      <h2 id="galeria-titulo">Guias que acalmam na hora da dúvida</h2>
       <p class="galeria-dica">Deslize para ver mais</p>
       <ul class="galeria">
         <li>
-          <figure class="celular"><img src="telas/jeitos.webp" width="540" height="1200" loading="lazy" alt="Guia Jeitos de amamentar do Amamenta, com a posição tradicional ilustrada"></figure>
-          <h3>Seis jeitos de amamentar</h3>
-          <p>Ilustrados, com a dica de quando cada um ajuda mais.</p>
-        </li>
-        <li>
-          <figure class="celular"><img src="telas/barriguinha.webp" width="540" height="1200" loading="lazy" alt="Guia Barriguinha em paz do Amamenta, com a ilustração da massagem e a lista antes de começar"></figure>
+          <figure class="celular"><img src="telas/barriguinha.webp" width="540" height="1200" loading="lazy" alt="Guia Barriguinha em paz do Amamenta, com a ilustração da massagem"></figure>
           <h3>Barriguinha em paz</h3>
           <p>Rotina guiada de 10 minutos para os gases, com 7 movimentos.</p>
         </li>
@@ -259,70 +263,28 @@
           <p>Os cuidados do berço, um por um, na hora de deitar.</p>
         </li>
         <li>
-          <figure class="celular"><img src="telas/jardim.webp" width="540" height="1200" loading="lazy" alt="O jardim do primeiro mês no Amamenta, em que cada página lida do guia vira uma flor"></figure>
-          <h3>O jardim do primeiro mês</h3>
-          <p>Um guia de 30 dias em que cada página lida vira uma flor.</p>
+          <figure class="celular"><img src="telas/consultas.webp" width="540" height="1200" loading="lazy" alt="As próximas consultas e as dúvidas para o pediatra no Amamenta"></figure>
+          <h3>A próxima consulta</h3>
+          <p>As dúvidas anotadas na hora em que surgem, abertas lá na frente do pediatra.</p>
+        </li>
+        <li>
+          <figure class="celular"><img src="telas/carta.webp" width="540" height="1200" loading="lazy" alt="A carta do mês no Amamenta, com o texto dos seis meses"></figure>
+          <h3>A carta do mês</h3>
+          <p>Um resumo do que vocês viveram, para guardar ou mandar para a família.</p>
         </li>
       </ul>
     </section>
 
-    <section class="chamada-recursos">
-      <p class="sobretitulo">Muito além do cronômetro</p>
-      <h2>Tudo o que a sua família usa do primeiro dia ao primeiro ano</h2>
-      <ul class="numeros">
-        <li><strong>12</strong> capítulos, de 1 mês a 1 ano</li>
-        <li><strong>72</strong> brincadeiras com passo a passo</li>
-        <li><strong>28</strong> lembranças para colecionar</li>
-        <li><strong>OMS</strong> mesmas curvas da Caderneta</li>
-      </ul>
-    </section>
-
-    <section class="recursos" aria-label="Também no app">
-      <article class="cartao">
-        <div class="mancha t-lavanda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div>
-        <h3>Sonecas e fraldas</h3>
-        <p>Onde e como o bebê dormiu, a posição da cabeça em cada soneca e as fraldas do dia, com cor e consistência. O histórico deixa corrigir tudo.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-terracota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7 3v5c0 4.5-3 8-7 9.5-4-1.5-7-5-7-9.5v-5z"/><path d="M12 8.5v6M9 11.5h6"/></svg></div>
-        <h3>SOS e alertas</h3>
-        <p>Os sinais que pedem atenção e os telefones que importam, como SAMU e Disque Saúde, a um toque.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-manteiga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
-        <h3>Livro do bebê</h3>
-        <p>As cartas de cada mês viram um livro em PDF do primeiro ano, com fotos, números e as frases de vocês.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-salvia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div>
-        <h3>Semana de boas-vindas</h3>
-        <p>Uma página por dia de vida, com a amamentação explicada dia a dia, no momento em que mais bate a dúvida.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-terracota"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3"/><path d="M4 12h16"/></svg></div>
-        <h3>Memórias</h3>
-        <p>Estante das cartas do mês, um retrato por mês, marcos observados, 28 lembranças para colecionar e fotos extras.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-lavanda"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div>
-        <h3>Backup quando você quiser</h3>
-        <p>Guarde uma cópia no Drive ou onde preferir e restaure num celular novo. Nada sai do aparelho sem você escolher.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-salvia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg></div>
-        <h3>E você?</h3>
-        <p>Nas primeiras 12 semanas, uma pergunta por semana sobre como você está, com um caminho para pedir ajuda se os dias pesarem.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-manteiga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l9-11h-6z"/></svg></div>
-        <h3>Atalhos no ícone</h3>
-        <p>Segure o ícone do app para começar a mamada no outro lado, anotar uma fralda ou uma soneca.</p>
-      </article>
-      <article class="cartao">
-        <div class="mancha t-terracota"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
-        <h3>O dia de relance</h3>
-        <p>Tela inicial mais clara e histórico separado por partes do dia.</p>
-      </article>
+    <section class="bloco">
+      <h2 class="titulo">E ainda tem</h2>
+      <dl class="mais">
+        <div><dt>SOS sempre à vista</dt><dd>Os sinais que pedem atenção e os telefones que importam, como SAMU e Disque Saúde, a um toque.</dd></div>
+        <div><dt>E você?</dt><dd>Nas primeiras 12 semanas, uma pergunta por semana sobre como você está, com um caminho para pedir ajuda.</dd></div>
+        <div><dt>Fraldas com detalhes</dt><dd>Cor e consistência, para lembrar na consulta. Dá para corrigir tudo no histórico.</dd></div>
+        <div><dt>Aviso da próxima mamada</dt><dd>De 3 em 3 horas ou no intervalo que você escolher.</dd></div>
+        <div><dt>Prematuros no tempo deles</dt><dd>Os saltos contam pela data prevista do parto.</dd></div>
+        <div><dt>Backup quando quiser</dt><dd>Guarde uma cópia onde preferir e restaure num celular novo.</dd></div>
+      </dl>
     </section>
 
     <section class="faixa">
@@ -338,6 +300,10 @@
       <details>
         <summary>O que é o acesso antecipado?</summary>
         <p>O Amamenta está em fase de testes na Google Play. Até abrir para todo mundo, o Google só libera a instalação para quem está na lista. É só um clique com a sua conta Google, e ninguém vê o seu e-mail. As atualizações chegam sozinhas pela Play Store.</p>
+      </details>
+      <details>
+        <summary>Estou grávida. Já dá para usar?</summary>
+        <p>A parte da gravidez chega na próxima atualização. Com o acesso antecipado, você recebe assim que ela sair. <a href="esperando.html">Veja o que vem</a>.</p>
       </details>
       <details>
         <summary>Precisa criar conta?</summary>
@@ -369,8 +335,8 @@
   </main>
 
   <footer class="rodape">
-    <p>Material educativo: o Amamenta não faz diagnóstico e não substitui o pediatra.</p>
-    <p><a href="privacidade.html">Política de privacidade</a></p>
+    <p>Material educativo: o Amamenta não faz diagnóstico e não substitui o pré-natal nem o pediatra.</p>
+    <p><a href="esperando.html">Gravidez</a> · <a href="privacidade.html">Política de privacidade</a></p>
     <p>Contato: Luis Augusto Kühn — luiskin2001@gmail.com</p>
   </footer>
 </div>
@@ -378,17 +344,6 @@
 <div class="barra-baixar" id="barra-baixar" hidden>
   <a class="selo selo-grande" href="baixar.html">Quero meu acesso antecipado</a>
 </div>
-<script>
-(function () {
-  var barra = document.getElementById('barra-baixar');
-  if (!barra || !('IntersectionObserver' in window)) return;
-  var abertura = document.querySelector('.abertura');
-  var final = document.querySelector('.chamada-final');
-  var verAbertura = true, verFinal = false;
-  function atualiza() { barra.hidden = verAbertura || verFinal; }
-  new IntersectionObserver(function (e) { verAbertura = e[0].isIntersecting; atualiza(); }).observe(abertura);
-  new IntersectionObserver(function (e) { verFinal = e[0].isIntersecting; atualiza(); }).observe(final);
-})();
-</script>
+<script src="barra.js"></script>
 </body>
 </html>

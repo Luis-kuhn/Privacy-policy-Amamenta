@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esperando o bebê com o Amamenta: da semana 4 à primeira mamada</title>
+<meta name="description" content="A gravidez semana a semana com o bebê em 3D, o pré-natal em ordem, o enxoval, a mala, o plano de parto e um botão grande para as contrações. Depois, o mesmo app para amamentar. Sem anúncios, para Android.">
+<meta name="theme-color" content="#FBF7F0">
+<meta property="og:title" content="Esperando o bebê com o Amamenta">
+<meta property="og:description" content="A gravidez semana a semana, o pré-natal, o enxoval, o plano de parto e as contrações. Depois, o mesmo app para amamentar.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://amamenta.app.br/esperando.html">
+<meta property="og:image" content="https://amamenta.app.br/telas/gravidez-hoje.webp">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina larga">
+  <header class="topo">
+    <a class="marca" href="./"><img src="icone.svg" alt="">Amamenta</a>
+    <nav><a href="./#amamentacao">Amamentação</a><a class="selo selo-pequeno" href="baixar.html">Meu convite</a></nav>
+  </header>
+
+  <main>
+    <section class="abertura">
+      <div>
+        <p class="em-breve">Chega na próxima atualização do app</p>
+        <h1>O Amamenta agora começa antes do bebê</h1>
+        <p class="lead">A semana certa, as consultas e a mala num lugar só. No dia, um botão grande para as contrações. Depois, o mesmo app para a primeira mamada.</p>
+        <a class="selo selo-grande selo-convite" href="baixar.html">Quero meu acesso antecipado</a>
+        <ul class="garantias">
+          <li>Sem anúncios</li>
+          <li>Sem cadastro</li>
+          <li>Funciona sem internet</li>
+        </ul>
+      </div>
+      <div class="semanas">
+        <div class="bebe3d" id="bebe3d">
+          <img src="arte/bebe/18.webp" width="480" height="480" alt="Ilustração em 3D do bebê na barriga" draggable="false">
+          <canvas width="480" height="480" aria-hidden="true"></canvas>
+        </div>
+        <p class="semana-dica">Arraste o bebê para girar</p>
+        <div class="semana-ficha">
+          <div class="fruta" id="semana-fruta" style="background-position: 0% 50%"></div>
+          <div aria-live="polite">
+            <span id="semana-numero">Semana 20</span>
+            <strong id="semana-comida">Do tamanho de uma banana</strong>
+            <span id="semana-medida">Cerca de 26 cm e 330 g, da cabeça aos pés</span>
+            <span id="semana-frase">Chupa o dedo: o mesmo reflexo de mamar.</span>
+          </div>
+        </div>
+        <div class="regua">
+          <button type="button" id="semana-menos" aria-label="Semana anterior">−</button>
+          <input type="range" id="regua" min="4" max="40" value="20" aria-label="Semana da gravidez">
+          <button type="button" id="semana-mais" aria-label="Próxima semana">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="destaque">
+      <div class="duplo">
+        <figure class="celular">
+          <img src="telas/gravidez-hoje.webp" width="540" height="1200" loading="lazy" alt="Tela Hoje do Amamenta na gravidez: 36 semanas, o bebê em 3D, do tamanho de uma mandioca, e a parada de agora no caminho">
+        </figure>
+        <figure class="celular">
+          <img src="telas/gravidez-semanas.webp" width="540" height="1200" loading="lazy" alt="As semanas da gravidez no Amamenta, com o que acontece em cada uma">
+        </figure>
+      </div>
+      <div>
+        <h2>Abra o app e veja só o que é desta semana</h2>
+        <ul class="beneficios">
+          <li>O que muda no bebê e em você, em leitura curta.</li>
+          <li>O bebê em 3D, do tamanho que os bebês costumam ter naquela semana. É uma ilustração, não o retrato do seu.</li>
+          <li>A conta sai do ultrassom, da última menstruação ou da fertilização, e muda se a equipe mudar a data.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2 class="titulo">Um caminho de oito paradas até o parto</h2>
+      <p class="apoio">Cada parada junta o que vale fazer naquela fase. Nenhuma fica trancada: dá para espiar as próximas ou voltar quando quiser.</p>
+      <div class="caminho">
+        <div class="trilha">
+          <svg viewBox="0 0 100 896" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M5 26C5 90 33 74 33 138S5 186 5 250 33 298 33 362 5 410 5 474 33 522 33 586 5 634 5 698 33 746 33 810"/></svg>
+          <ol class="paradas">
+            <li><strong>O começo</strong><span>Vamos com calma</span></li>
+            <li><strong>Barriga e nomes</strong><span>A primeira foto da barriga</span></li>
+            <li><strong>Sentir mexer</strong><span>Um toque em “Mexeu!” guarda o dia</span></li>
+            <li><strong>Enxoval</strong><span>Quantas peças de cada tamanho</span></li>
+            <li><strong>Plano de parto</strong><span>O parto que você quer</span></li>
+            <li><strong>Mala e telefones</strong><span>A mala na porta, os números à mão</span></li>
+            <li><strong>Contrações</strong><span>Um toque só para conhecer o botão</span></li>
+            <li><strong>Amamentar</strong><span>Os primeiros dias, lidos antes</span></li>
+          </ol>
+        </div>
+        <figure class="celular">
+          <img src="telas/gravidez-viagem.webp" width="540" height="1200" loading="lazy" alt="O caminho da gravidez no Amamenta, com as paradas feitas e a de agora em destaque">
+        </figure>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2 class="titulo">Catorze aulas curtas, para ler em pé na fila</h2>
+      <p class="apoio">Do enjoo do primeiro mês ao colo na sala de parto, com desenhos em 3D e uma página para quem acompanha.</p>
+      <ol class="aulas" tabindex="0" aria-label="As aulas da gravidez">
+        <li><div class="cena p-lavanda"><img src="arte/aula-01.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Um começo com calma</h3></li>
+        <li><div class="cena p-salvia"><img src="arte/aula-02.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Quem cuida de você</h3></li>
+        <li><div class="cena p-manteiga"><img src="arte/aula-03.webp" width="440" height="319" loading="lazy" alt=""></div><h3>O corpo que muda</h3></li>
+        <li><div class="cena p-terracota"><img src="arte/aula-04.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Respirar e soltar o corpo</h3></li>
+        <li><div class="cena p-salvia"><img src="arte/aula-05.webp" width="440" height="319" loading="lazy" alt=""></div><h3>A barriga que endurece</h3></li>
+        <li><div class="cena p-lavanda"><img src="arte/aula-06.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Mexer o corpo</h3></li>
+        <li><div class="cena p-terracota"><img src="arte/aula-07.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Normal e cesárea</h3></li>
+        <li><div class="cena p-manteiga"><img src="arte/aula-08.webp" width="440" height="319" loading="lazy" alt=""></div><h3>O que você pode pedir</h3></li>
+        <li><div class="cena p-lavanda"><img src="arte/aula-09.webp" width="440" height="319" loading="lazy" alt=""></div><h3>As fases do parto</h3></li>
+        <li><div class="cena p-salvia"><img src="arte/aula-10.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Para quem acompanha</h3></li>
+        <li><div class="cena p-manteiga"><img src="arte/aula-11.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Treino ou de verdade?</h3></li>
+        <li><div class="cena p-terracota"><img src="arte/aula-12.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Atravessar a contração</h3></li>
+        <li><div class="cena p-salvia"><img src="arte/aula-13.webp" width="440" height="319" loading="lazy" alt=""></div><h3>A hora dourada</h3></li>
+        <li><div class="cena p-lavanda"><img src="arte/aula-14.webp" width="440" height="319" loading="lazy" alt=""></div><h3>Cuidar de você também</h3></li>
+      </ol>
+    </section>
+
+    <section class="destaque invertido" id="pre-natal">
+      <figure class="celular">
+        <img src="telas/pre-natal.webp" width="540" height="1200" loading="lazy" alt="A Saúde da gravidez no Amamenta, com a próxima consulta, os exames e as vacinas do pré-natal">
+      </figure>
+      <div>
+        <h2>O pré-natal em ordem, sem procurar papel</h2>
+        <ul class="beneficios">
+          <li>Os exames e as vacinas da Caderneta da Gestante, com o dia em que foram feitos.</li>
+          <li>As consultas com aviso na véspera e as dúvidas anotadas na hora em que surgem, em letra grande para ler lá.</li>
+          <li>Pressão, glicemia e outras medidas, do jeito que a equipe pediu. O app guarda o número e não diz se está bom ou ruim: quem lê é a equipe.</li>
+          <li>Um resumo em PDF, de uma página, para levar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="par">
+      <article class="painel p-manteiga">
+        <h2>O enxoval na conta certa</h2>
+        <p>Bebê que nasce no calor quase não usa roupa quentinha no RN: o frio vai pegar lá no G. O varal faz essa conta e diz quantas peças separar em cada tamanho.</p>
+        <p>A lista de presentes vai pronta para a família, em texto ou PDF, e as roupas que chegam ganham lugar no armário, com foto.</p>
+        <div class="duas">
+          <figure class="celular"><img src="telas/enxoval.webp" width="540" height="1200" loading="lazy" alt="O varal das estações no enxoval do Amamenta, com as roupas de cada tamanho"></figure>
+          <figure class="celular"><img src="telas/enxoval-lista.webp" width="540" height="1200" loading="lazy" alt="A lista do enxoval no Amamenta, com o que já tem e o que falta"></figure>
+        </div>
+      </article>
+      <article class="painel p-terracota">
+        <h2>A barriga cresce, e as fotos contam</h2>
+        <p>A câmera do app mostra a foto anterior por cima da nova, para a barriga sair sempre no mesmo lugar.</p>
+        <p>Ficam guardados também o ultrassom, o som do coração, os nomes da lista e cartas que só abrem no nascimento ou no primeiro ano.</p>
+        <div class="duas">
+          <figure class="celular"><img src="telas/gravidez-barriga.webp" width="540" height="1200" loading="lazy" alt="Seis fotos da barriga em semanas diferentes, lado a lado, no Amamenta"></figure>
+          <figure class="celular"><img src="telas/gravidez-memorias.webp" width="540" height="1200" loading="lazy" alt="As Memórias da gravidez no Amamenta: barriga, ultrassom, coração e cartas"></figure>
+        </div>
+      </article>
+    </section>
+
+    <section class="destaque">
+      <div class="duplo">
+        <figure class="celular">
+          <img src="telas/plano-de-parto.webp" width="540" height="1200" loading="lazy" alt="O plano de parto no Amamenta, com perguntas curtas e respostas para tocar">
+        </figure>
+        <figure class="celular">
+          <img src="telas/seu-dia.webp" width="540" height="1200" loading="lazy" alt="O seu dia no Amamenta: recados em envelopes, o quarto e as músicas para o parto">
+        </figure>
+      </div>
+      <div>
+        <h2>O parto que você quer, dito antes</h2>
+        <ul class="beneficios">
+          <li>O plano de parto em perguntas curtas. Na dúvida, “conversar com a equipe” também é resposta, e tudo cabe numa folha para imprimir.</li>
+          <li>Recados de quem você ama, escritos ou em voz, fechados em envelopes para abrir no dia.</li>
+          <li>A mala da mãe, do bebê e de quem acompanha, para marcar aos poucos.</li>
+          <li>A maternidade e a doula a um toque.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="noturno" id="contracoes">
+      <div>
+        <h2>Um botão do tamanho da mão para as contrações</h2>
+        <ul class="beneficios">
+          <li>Um toque quando começa, outro quando passa. O app faz as contas do intervalo e da duração.</li>
+          <li>Marca pela tela bloqueada, pelo widget ou na mão de quem está ao lado, e a doula recebe o resumo por mensagem.</li>
+          <li>O Modo parto junta ideias de alívio, as vozes e as cartas guardadas, e as músicas do celular tocam com a tela apagada.</li>
+          <li>O combinado com a equipe fica à vista. O app nunca diz a hora de ir: quem decide é a equipe.</li>
+        </ul>
+      </div>
+      <div class="leque">
+        <figure class="celular"><img src="telas/contracao.webp" width="540" height="1200" loading="lazy" alt="Uma contração em andamento no Amamenta, com 41 segundos e o botão grande Passou"></figure>
+        <figure class="celular"><img src="telas/contracoes.webp" width="540" height="1200" loading="lazy" alt="Entre duas contrações no Amamenta, com o intervalo e a duração da última hora e o botão Começou"></figure>
+        <figure class="celular"><img src="telas/modo-parto.webp" width="540" height="1200" loading="lazy" alt="O Modo parto do Amamenta, com uma ideia de alívio, as cartas e as vozes guardadas"></figure>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <div class="chegou p-salvia">
+        <div>
+          <h2>Um toque em “Chegou!” e o app já é o do bebê</h2>
+          <p>A primeira mamada, o sono e as fraldas começam ali mesmo, sem baixar nada nem cadastrar de novo.</p>
+          <p>As fotos da barriga, o som do coração e as cartas abrem o livro dele, no capítulo “Antes de você chegar”. Se o bebê já nasceu, dá para guardar a gravidez depois.</p>
+          <p><a href="./#amamentacao"><strong>Ver a parte da amamentação</strong></a></p>
+        </div>
+        <img src="arte/dourada.webp" width="640" height="464" loading="lazy" alt="Desenho da mãe com o bebê no peito logo depois do parto">
+      </div>
+    </section>
+
+    <section class="faixa">
+      <div class="mancha t-salvia" style="background: var(--superficie)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div>
+      <div>
+        <h2>A gravidez fica no seu celular</h2>
+        <p>Datas, exames, medidas, fotos e cartas são guardados no próprio aparelho, e o desenvolvedor não recebe nenhum deles. Só saem do celular se você compartilhar, fizer um backup ou ligar o seu Google Drive. Os avisos aparecem na tela bloqueada, e o Android deixa esconder. <a href="privacidade.html">Leia a política de privacidade</a>.</p>
+      </div>
+    </section>
+
+    <section class="perguntas" aria-labelledby="perguntas-titulo">
+      <h2 id="perguntas-titulo">Perguntas rápidas</h2>
+      <details>
+        <summary>O app substitui o pré-natal?</summary>
+        <p>Não. É material educativo e um caderno para as anotações. O Amamenta não é um dispositivo médico, não faz diagnóstico e não interpreta exame. Siga sempre a sua equipe.</p>
+      </details>
+      <details>
+        <summary>Ele avisa a hora de ir para a maternidade?</summary>
+        <p>Não. Quem decide isso é a equipe do seu pré-natal. O app guarda o combinado de vocês e deixa à vista, ao lado das contrações marcadas. Com sangramento, bebê mexendo menos, bolsa rompida, febre, dor de cabeça forte, vista embaçada, contração que passa de 2 minutos ou vontade de fazer força, não espere: ligue para a maternidade ou para o 192.</p>
+      </details>
+      <details>
+        <summary>Quando a parte da gravidez chega?</summary>
+        <p>Na próxima atualização do app. Quem já tem o acesso antecipado recebe sozinho, pela Play Store.</p>
+      </details>
+      <details>
+        <summary>Já uso o Amamenta com o meu bebê. Dá para acompanhar outra gravidez?</summary>
+        <p>Sim. Ela entra ao lado do bebê que já está no app, cada um com os seus registros.</p>
+      </details>
+      <details>
+        <summary>E se a gravidez terminar antes?</summary>
+        <p>Dá para encerrar em poucos toques. Os avisos param na hora, e o que foi guardado fica com você ou é apagado, como preferir.</p>
+      </details>
+      <details>
+        <summary>Funciona no iPhone?</summary>
+        <p>Por enquanto, só no Android.</p>
+      </details>
+    </section>
+
+    <section class="chamada-final">
+      <img src="icone.svg" alt="" width="72" height="72">
+      <h2>Comece pela semana de hoje.</h2>
+      <a class="selo selo-grande" href="baixar.html">Quero meu acesso antecipado</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Material educativo: o Amamenta não é um dispositivo médico, não faz diagnóstico e não substitui o pré-natal nem o pediatra.</p>
+    <p><a href="./">Início</a> · <a href="privacidade.html">Política de privacidade</a></p>
+    <p>Contato: Luis Augusto Kühn — luiskin2001@gmail.com</p>
+  </footer>
+</div>
+
+<div class="barra-baixar" id="barra-baixar" hidden>
+  <a class="selo selo-grande" href="baixar.html">Quero meu acesso antecipado</a>
+</div>
+<script src="semanas.js"></script>
+<script src="barra.js"></script>
+</body>
+</html>
