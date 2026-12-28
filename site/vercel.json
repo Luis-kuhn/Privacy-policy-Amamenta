@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:caminho*",
+      "has": [{ "type": "host", "value": "www.amamenta.app.br" }],
+      "destination": "https://amamenta.app.br/:caminho*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/novidades/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ]
+}

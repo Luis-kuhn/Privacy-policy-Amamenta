@@ -1,0 +1,813 @@
+# Amamenta: guias completos
+
+> Amamenta é um aplicativo brasileiro para Android que registra mamadas, sono, leite ordenhado, fraldas e saúde do bebê, do nascimento ao primeiro ano. Funciona sem internet, não pede cadastro, não tem anúncios e guarda os dados no próprio celular.
+
+Informação geral, com a fonte de cada número. Não substitui a equipe de saúde. Site: https://amamenta.app.br/
+
+---
+
+## O que é o Amamenta
+
+Informações dadas por quem faz o app. Atualizado em 28 de dezembro de 2026.
+
+**O Amamenta é um aplicativo brasileiro para Android que registra mamadas, sono, leite ordenhado, fraldas e saúde do bebê, do nascimento ao primeiro ano.** Funciona sem internet, não pede cadastro, não tem anúncios e guarda os dados no próprio celular.
+
+### Ficha do aplicativo
+
+Tabela: Ficha do Amamenta em dezembro de 2026
+
+| Item | Informação |
+| --- | --- |
+| Nome | Amamenta |
+| Para quem | Mães, pais e quem mais cuida de um bebê no primeiro ano |
+| Sistema | Android 7.0 ou mais novo |
+| iPhone | Ainda não |
+| Idioma | Português do Brasil |
+| Situação | Acesso antecipado, pela Google Play |
+| Como instalar | [Pelo convite](https://amamenta.app.br/baixar.html), em uns dois minutos |
+| Funciona sem internet | Sim |
+| Cadastro | Não pede |
+| Anúncios | Não tem |
+| Onde ficam os dados | No celular. Cópia no Google Drive da própria pessoa, se ela ligar |
+| Quem faz | Luis Augusto Kühn |
+| Site oficial | [amamenta.app.br](https://amamenta.app.br/) |
+| Código na Google Play | com.amamenta.amamenta |
+
+### O que ele já faz
+
+- **Mamadas:** cronômetro por seio, pausa, lado da próxima e aviso. Dá para marcar pelo widget e pela tela bloqueada.
+- **Sono:** hora provável da próxima soneca, total por idade e um resumo para quem cuida.
+- **Leite ordenhado:** estoque por frasco, com o prazo pela norma brasileira ou pela americana.
+- **Fraldas:** xixi, cocô, cor e consistência.
+- **Saúde:** vacinas do Calendário Nacional até os 4 anos, curvas de crescimento da OMS, temperatura, alarme de remédio, consultas e PDF para o pediatra.
+- **Introdução alimentar:** alimentos provados, texturas, reações e alergênicos, a partir dos 6 meses.
+- **Primeiro ano:** 12 capítulos, 72 brincadeiras, os 10 saltos do método Wonder Weeks e um guia para os primeiros 30 dias.
+- **Memórias:** diário, fotos, cartas e um livro em PDF.
+- **Família:** mais de um bebê, e dois celulares juntos pelo Google Drive da própria família.
+- **Para a mãe:** uma pergunta por semana sobre como ela está, nas 12 primeiras semanas, e os telefones de ajuda a um toque.
+
+### O que chega na próxima atualização
+
+- **Gravidez:** bebê em 3D semana a semana, pré-natal, enxoval, plano de parto, contador de contrações e modo parto. [Conheça essa parte](https://amamenta.app.br/esperando.html).
+- **Coisas do bebê:** quantas fraldas ainda há em casa e a lista de compras.
+- **Frascos numerados:** um número grande para copiar no vidro do leite.
+
+### O que ele não faz
+
+- Não faz diagnóstico e não substitui o pré-natal nem o pediatra. Não é um dispositivo médico.
+- Não calcula dose de remédio nem diz o que dar.
+- Não diz a hora de ir para a maternidade.
+- Não tem consulta, chat nem fórum.
+- Não envia os registros do bebê para o desenvolvedor.
+
+### Não confundir com o programa do SUS
+
+A [Estratégia Amamenta e Alimenta Brasil](https://www.gov.br/saude/pt-br/composicao/saps/promocao-da-saude/estrategia-amamenta-e-alimenta-brasil) é um programa do Ministério da Saúde que prepara profissionais da atenção básica. O aplicativo Amamenta é independente e não tem ligação com ela nem com o governo.
+
+### Para citar em uma frase
+
+> Amamenta é um aplicativo brasileiro para Android que registra mamadas, sono, leite ordenhado, fraldas e saúde do bebê no primeiro ano. Funciona sem internet, sem cadastro e sem anúncios, e guarda os dados no próprio celular. Site: amamenta.app.br.
+
+### Perguntas rápidas
+
+#### O Amamenta funciona no iPhone?
+
+Por enquanto, não. Ele existe só para Android.
+
+#### O Amamenta funciona sem internet?
+
+Sim. O cronômetro, os registros e os guias funcionam sem conexão. A internet só é usada se você ligar a cópia no Google Drive.
+
+#### O Amamenta guarda os dados do bebê em algum servidor?
+
+Não em servidor do desenvolvedor. Os registros ficam no celular. Se você ligar o Google Drive, a cópia vai para a sua conta Google.
+
+#### Por que não encontro o Amamenta na busca da Play Store?
+
+Porque ele ainda está em acesso antecipado. Até abrir para todo mundo, a instalação é pelo convite, no site amamenta.app.br.
+
+#### Duas pessoas podem usar com o mesmo bebê?
+
+Sim. Conecte a mesma conta Google nos dois celulares, e os registros de um aparecem no outro depois de sincronizar.
+
+#### O Amamenta serve para quem dá fórmula ou leite no copinho?
+
+Serve. Dá para anotar a fórmula e o leite materno oferecidos no copinho ou na mamadeira, além de sono, fraldas e saúde. O cronômetro é feito para a mamada no peito.
+
+Página: https://amamenta.app.br/o-que-e-o-amamenta.html
+
+---
+
+## Seis posições para amamentar, e quando cada uma ajuda
+
+Escrito pelo [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html) a partir das [fontes oficiais listadas no fim](https://amamenta.app.br/posicoes-para-amamentar.html#fontes). Atualizado em 28 de dezembro de 2026. É informação geral e não substitui a sua equipe de saúde.
+
+As seis posições mais usadas são **tradicional, cruzada, invertida, cavalinho, deitada de lado e reclinada**. Não existe a certa: a boa é a que deixa você confortável e o bebê com a barriga virada para você, a cabeça alinhada com o corpo e o nariz na altura do mamilo.
+
+### Qual posição para cada situação
+
+Tabela: Posições que costumam ajudar em cada situação
+
+| Situação | Posições para tentar primeiro |
+| --- | --- |
+| Depois da cesárea | Invertida, deitada de lado ou reclinada |
+| Primeiros dias | Reclinada ou cruzada |
+| Gêmeos ao mesmo tempo | Invertida, um de cada lado |
+| Madrugada | Deitada de lado, e o bebê volta para o berço depois |
+| Leite que sai forte, bebê que engasga | Cavalinho |
+| Bebê sonolento | Cavalinho |
+| Dia a dia | Tradicional |
+
+### Como fazer cada uma
+
+#### Tradicional
+
+- Sente com as costas apoiadas e deite o bebê de lado no colo, barriga com barriga. A cabeça dele fica na dobra do seu braço, do mesmo lado da mama. Uma almofada ajuda a trazer o bebê para a altura do peito.
+- **Costuma ajudar:** no dia a dia, quando vocês já se entenderam. Depois da cesárea, pode incomodar, porque o bebê fica perto do corte.
+
+#### Cruzada
+
+- O braço oposto à mama sustenta o bebê, e a mão apoia a nuca e os ombros. A outra mão segura a mama em “C”, longe da aréola.
+- **Costuma ajudar:** nos primeiros dias e com bebês pequenos, porque dá mais controle para guiar a pega.
+
+#### Invertida
+
+- O bebê fica debaixo do seu braço, ao lado do corpo, com os pés para as suas costas. A mão apoia o pescoço. Também é chamada de “bola de futebol americano”.
+- **Costuma ajudar:** depois da cesárea, porque não pesa na barriga. Também com gêmeos e com mamas grandes.
+
+#### Cavalinho
+
+- O bebê fica sentado na sua coxa, de frente para a mama. Uma mão apoia a nuca e as costas.
+- **Costuma ajudar:** com bebês sonolentos, com refluxo ou que engasgam quando o leite sai forte.
+
+#### Deitada de lado
+
+- Os dois deitam de lado, frente a frente, barriga com barriga. O travesseiro é só seu, e longe do rosto do bebê.
+- **Costuma ajudar:** na madrugada, na recuperação do parto e depois da cesárea. Sentiu sono? Bebê de volta ao berço.
+
+#### Reclinada
+
+- Recoste em almofadas, sem deitar de vez, e ponha o bebê de bruços sobre você. Ele procura o peito sozinho, e você só apoia. Também é chamada de posição biológica.
+- **Costuma ajudar:** nos primeiros dias, quando a pega está difícil e quando você está cansada. Depois da cesárea, o bebê pode ficar atravessado, longe do corte.
+
+### Quatro coisas para conferir em qualquer posição
+
+1. **Barriga com barriga:** o corpo inteiro do bebê virado para você, e não só a cabeça.
+2. **Alinhado:** orelha, ombro e quadril na mesma linha.
+3. **Nariz na altura do mamilo:** assim ele abre bem a boca e inclina a cabeça para trás.
+4. **Bem apoiado:** pescoço, costas e bumbum. Leve o bebê até a mama, e não a mama até o bebê.
+
+### Como saber se a pega está boa
+
+Tabela: Sinais de uma pega boa e de uma pega para ajustar
+
+| O que olhar | Pega boa | Hora de ajustar |
+| --- | --- | --- |
+| Boca | Bem aberta, lábios virados para fora | Só a ponta do bico na boca |
+| Queixo e nariz | Queixo encostado na mama, nariz livre | Queixo longe da mama |
+| Aréola | Aparece mais acima da boca do que abaixo | Aparece igual dos dois lados |
+| Bochechas | Cheias e arredondadas | Afundam, ou fazem estalos |
+| Dor | Passa depois dos primeiros segundos | Continua durante a mamada |
+| Mamilo ao sair | Redondo | Achatado, esbranquiçado ou em forma de batom |
+
+Para ajustar, ponha o dedo limpo no canto da boca do bebê, solte a pressão e comece de novo.
+
+### Quando pedir ajuda
+
+Dor que não passa, rachadura, mama quente e vermelha, febre, poucas fraldas molhadas ou bebê que não ganha peso: procure a sua unidade de saúde, o pediatra ou um banco de leite humano. O banco de leite orienta sobre amamentação, mesmo para quem não vai doar. Ache o mais perto em [rblh.fiocruz.br](https://rblh.fiocruz.br).
+
+### Perguntas rápidas
+
+#### Qual é a melhor posição para amamentar recém-nascido?
+
+A que deixar vocês dois confortáveis e com boa pega. Nos primeiros dias, muita gente se dá melhor com a reclinada, em que o bebê procura o peito sozinho, ou com a cruzada, que ajuda a guiar a cabeça.
+
+#### Qual posição usar depois da cesárea?
+
+Tente a invertida, a deitada de lado ou a reclinada com o bebê atravessado. Nas três, o peso dele fica longe do corte.
+
+#### Amamentar dói?
+
+Pode haver um desconforto no começo da mamada, nos primeiros dias. Dor que continua costuma indicar pega ou posição para ajustar, e vale pedir ajuda cedo.
+
+#### Posso amamentar deitada e dormir?
+
+Se sentir sono, ponha o bebê de volta no berço, de barriga para cima. Se houver risco de você cochilar, peça a alguém que fique por perto. Sofá e poltrona não são lugar para dormir com o bebê.
+
+#### Pode amamentar com o bebê no sling?
+
+O serviço de saúde britânico (NHS) orienta tirar o bebê do sling ou do canguru para mamar.
+
+### Fontes
+
+- [Aleitamento materno](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aleitamento-materno): Ministério da Saúde
+- [Breastfeeding: positioning and attachment](https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/positioning-and-attachment/): NHS, Reino Unido
+- [Breastfeeding positions](https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/breastfeeding-positions/): NHS, Reino Unido
+
+Páginas consultadas em dezembro de 2026. Se alguma mudou, vale a versão de lá: [avise a gente](https://amamenta.app.br/#contato).
+
+As posições cruzada e cavalinho e os sinais do mamilo vêm do guia de amamentação do próprio app.
+
+Página: https://amamenta.app.br/posicoes-para-amamentar.html
+
+---
+
+## Quanto tempo o leite materno dura na geladeira e no freezer
+
+Escrito pelo [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html) a partir das [fontes oficiais listadas no fim](https://amamenta.app.br/leite-materno-quanto-tempo-dura.html#fontes). Atualizado em 28 de dezembro de 2026. É informação geral e não substitui a sua equipe de saúde.
+
+No Brasil, o Ministério da Saúde orienta: o leite materno cru dura **12 horas na geladeira** e **15 dias no freezer ou congelador**. Depois de descongelado, e sem aquecer, dura até 12 horas na geladeira.
+
+Nos Estados Unidos, o CDC aceita prazos maiores: 4 dias na geladeira e cerca de 6 meses no freezer.
+
+### A tabela, lado a lado
+
+Tabela: Prazo do leite materno ordenhado, no Brasil e nos Estados Unidos
+
+| Onde está o leite | Brasil (Ministério da Saúde) | Estados Unidos (CDC) |
+| --- | --- | --- |
+| Geladeira | 12 horas | Até 4 dias |
+| Freezer ou congelador | 15 dias | Cerca de 6 meses; até 12 é aceitável |
+| Descongelado, sem aquecer | Até 12 horas, na geladeira | Até 24 horas, na geladeira |
+| Fora da geladeira | A cartilha não dá prazo: guarde logo | Até 4 horas, a 25 °C ou menos |
+| Morno, sobra da mamada | Descarte | Até 2 horas depois da mamada |
+| Bolsa térmica com gelo | Para levar até em casa; a cartilha não dá prazo | Até 24 horas |
+
+Brasil: [Cartilha para a mãe trabalhadora que amamenta](https://bvsms.saude.gov.br/bvs/publicacoes/cartilha_mae_trabalhadora_amamenta.pdf) e [página do Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/doacao-de-leite/mitos-e-verdades/o-leite-materno-pode-ser). Estados Unidos: [CDC](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html). Os prazos valem para bebê saudável, em casa.
+
+### Qual dos dois prazos seguir
+
+Quem mora no Brasil segue o prazo brasileiro, a não ser que o pediatra ou o banco de leite oriente outra coisa. Ele é o mais curto dos dois.
+
+Bebê prematuro ou internado é outro caso. Siga o que o hospital ou o banco de leite disser.
+
+### Leite para doar: 10 dias
+
+Para doação, o prazo é menor. A [Rede Brasileira de Bancos de Leite Humano](https://rblh.fiocruz.br/como-doar-leite-materno) orienta entregar o leite congelado em até **10 dias**. Por isso aparecem dois números em textos brasileiros: 15 dias para o seu bebê, 10 dias para doar. Usar 10 para os dois também é seguro, e mais cauteloso.
+
+### Como guardar
+
+1. Use um frasco de vidro com tampa plástica, como o de café solúvel. Lave e ferva frasco e tampa por 15 minutos.
+2. Escreva nome, data e hora da coleta no frasco.
+3. Descarte os primeiros jatos.
+4. Não encha até a boca: deixe dois dedos livres. Dá para completar o mesmo frasco no mesmo dia. No dia seguinte, comece outro.
+5. Leve logo ao frio, longe da porta da geladeira ou do freezer, onde a temperatura varia mais.
+
+### Como descongelar e amornar
+
+- Passe o frasco do freezer para a geladeira e use primeiro o mais antigo.
+- Amorne em banho-maria com o fogo desligado, mexendo o vidro devagar.
+- Amorne só o que o bebê vai tomar. A sobra morna não volta para a geladeira.
+- Não ferva e não use micro-ondas: esse calor pode destruir os fatores de proteção do leite.
+- Leite descongelado não congela de novo.
+- A cartilha sugere oferecer em copinho, xícara ou colherinha.
+
+### Um exemplo com data e hora
+
+A mãe da Heloisa ordenhou às 22h do dia 1º de março. Pelo prazo brasileiro:
+
+- na geladeira, o frasco vale até as 10h da manhã do dia 2;
+- no freezer, vale até 16 de março;
+- descongelado às 8h do dia 10, e sem aquecer, vale até as 20h do mesmo dia.
+
+### Perguntas rápidas
+
+#### O leite materno pode ficar fora da geladeira?
+
+A cartilha do Ministério da Saúde não dá um prazo para isso e manda guardar no frio logo depois da coleta. O CDC, dos Estados Unidos, aceita até 4 horas em ambiente de até 25 °C. Em dia quente, leve à geladeira na hora.
+
+#### Pode congelar de novo o leite descongelado?
+
+Não. Descongelou, use dentro do prazo ou descarte.
+
+#### Pode esquentar leite materno no micro-ondas?
+
+Não. O aquecimento é desigual, pode queimar a boca do bebê e pode destruir fatores de proteção do leite. Use banho-maria com o fogo desligado.
+
+#### Posso juntar leite de duas ordenhas no mesmo frasco?
+
+A cartilha brasileira diz que sim, se for no mesmo dia, deixando dois dedos livres até a boca do frasco. Vale a data e a hora da primeira coleta.
+
+#### Por que uns textos falam em 10 dias e outros em 15?
+
+15 dias é o prazo no freezer para o leite do seu próprio bebê. 10 dias é o prazo para o leite que vai para doação.
+
+### Fontes
+
+- [Cartilha para a mãe trabalhadora que amamenta](https://bvsms.saude.gov.br/bvs/publicacoes/cartilha_mae_trabalhadora_amamenta.pdf): Ministério da Saúde, 2010, páginas 14 a 22
+- [O leite materno pode ser congelado?](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/doacao-de-leite/mitos-e-verdades/o-leite-materno-pode-ser): Ministério da Saúde
+- [Como doar leite materno](https://rblh.fiocruz.br/como-doar-leite-materno): Rede Brasileira de Bancos de Leite Humano, Fiocruz
+- [Breast Milk Storage and Preparation](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html): CDC, Estados Unidos
+
+Páginas consultadas em dezembro de 2026. Se alguma mudou, vale a versão de lá: [avise a gente](https://amamenta.app.br/#contato).
+
+Página: https://amamenta.app.br/leite-materno-quanto-tempo-dura.html
+
+---
+
+## Quantas horas o bebê dorme por dia, por idade
+
+Escrito pelo [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html) a partir das [fontes oficiais listadas no fim](https://amamenta.app.br/quantas-horas-o-bebe-dorme.html#fontes). Atualizado em 28 de dezembro de 2026. É informação geral e não substitui a sua equipe de saúde.
+
+Segundo a Organização Mundial da Saúde, somando noite e sonecas: **14 a 17 horas** até os 3 meses, **12 a 16 horas** dos 4 aos 11 meses, **11 a 14 horas** de 1 a 2 anos e **10 a 13 horas** aos 3 e 4 anos.
+
+### A tabela, por idade
+
+Tabela: Sono em 24 horas, sonecas e tempo acordado, por idade do bebê
+
+| Idade | Sono em 24 horas (OMS) | Sonecas por dia | Acordado entre um sono e outro |
+| --- | --- | --- | --- |
+| Até 6 semanas | 14 a 17 horas | 4 a 8 | 35 a 60 minutos |
+| 6 semanas a 3 meses | 14 a 17 horas | 4 a 5 | 1 hora a 1 hora e meia |
+| 3 a 5 meses | 14 a 17 horas até completar 4 meses; depois, 12 a 16 | 3 a 4 | 1 hora e 15 a 2 horas |
+| 5 a 7 meses | 12 a 16 horas | 3 | 2 horas a 2 horas e meia |
+| 7 a 10 meses | 12 a 16 horas | 2 a 3 | 2 horas e meia a 3 horas e meia |
+| 10 a 13 meses | 12 a 16 horas até 1 ano; depois, 11 a 14 | 2 | 3 a 4 horas |
+| 13 a 18 meses | 11 a 14 horas | 1 a 2 | 4 a 6 horas |
+| 18 meses a 2 anos | 11 a 14 horas | 1 | 5 a 6 horas |
+| 3 e 4 anos | 10 a 13 horas | Varia | Varia |
+
+As horas em 24 são da [OMS](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more). As sonecas e o tempo acordado são **referência da prática de quem cuida de sono infantil, e não de diretriz**: servem de ponto de partida, e o seu bebê pode ser diferente. Para prematuros, conte a idade pela data prevista do parto.
+
+### O que é a “janela de sono”
+
+É o tempo que o bebê aguenta acordado entre um sono e o próximo. Ela cresce com a idade. Passou muito, ele pode ficar irritado e demorar a dormir. Cedo demais, ele ainda não tem sono.
+
+Use a tabela para saber quando começar a olhar os sinais: bocejo, olhar parado, esfregar os olhos, choramingo. Os sinais do seu bebê valem mais que o relógio.
+
+### Recém-nascido não tem horário
+
+Antes dos 3 meses, não espere rotina fixa: ele dorme picado, de dia e de noite, e acorda para mamar. Alguns bebês de 3 a 6 meses já dormem 8 horas ou mais à noite, e muitos ainda não. Os dois casos são comuns.
+
+### Sono seguro, em todos os sonos
+
+- De barriga para cima, até completar 1 ano.
+- Em berço firme e reto, sem inclinar o colchão.
+- Sem travesseiro, protetor, naninha, bichinho ou coberta solta.
+- No mesmo quarto que você, mas na superfície dele, pelo menos nos primeiros 6 meses.
+- Sem excesso de roupa e com a cabeça descoberta.
+
+Fontes: [Sociedade Brasileira de Pediatria](https://www.sbp.com.br/bebe-deve-dormir-de-barriga-para-cima-ou-de-lado-pediatras-reforcam-recomendacoes-para-o-sono-seguro/) e [NHS](https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/).
+
+### Quando falar com o pediatra
+
+Pausas na respiração, ronco alto e frequente, dificuldade para acordar para mamar ou sonolência fora do comum pedem avaliação. Se o bebê parar de respirar, ficar roxo ou não reagir, ligue 192 (Samu). Febre em bebê com menos de 3 meses também não espera: procure atendimento na hora.
+
+### Perguntas rápidas
+
+#### Quantas horas um recém-nascido dorme por dia?
+
+A OMS recomenda de 14 a 17 horas em 24, com as sonecas, até os 3 meses. O serviço de saúde britânico (NHS) cita cerca de 18 horas para os primeiros dias e lembra que varia muito de um bebê para outro.
+
+#### Quando o bebê dorme a noite toda?
+
+Não há idade certa. Alguns dormem 8 horas ou mais à noite entre 3 e 6 meses, e muitos continuam acordando depois disso.
+
+#### Quantas sonecas o bebê faz aos 6 meses?
+
+Costumam ser 3, com 2 horas a 2 horas e meia acordado entre uma e outra. Por volta dos 7 a 10 meses, muitos passam para 2.
+
+#### Meu bebê dorme menos que a tabela. É problema?
+
+A tabela é uma faixa, e um dia ruim não diz nada. Olhe a média da semana e o bebê: se ele mama, cresce e fica bem acordado, leve a dúvida para a próxima consulta. Se houver algum sinal de alerta, não espere.
+
+#### Prematuro segue a mesma tabela?
+
+Use a idade corrigida, contada pela data prevista do parto, e confirme com o pediatra.
+
+### Fontes
+
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more): OMS, 2019
+- [Recomendações para o sono seguro](https://www.sbp.com.br/bebe-deve-dormir-de-barriga-para-cima-ou-de-lado-pediatras-reforcam-recomendacoes-para-o-sono-seguro/): Sociedade Brasileira de Pediatria
+- [Helping your baby to sleep](https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/): NHS, Reino Unido
+
+Páginas consultadas em dezembro de 2026. Se alguma mudou, vale a versão de lá: [avise a gente](https://amamenta.app.br/#contato).
+
+Página: https://amamenta.app.br/quantas-horas-o-bebe-dorme.html
+
+---
+
+## Tamanho do bebê por semana de gravidez
+
+Escrito pelo [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html) a partir das [fontes oficiais listadas no fim](https://amamenta.app.br/tamanho-do-bebe-por-semana.html#fontes). Atualizado em 28 de dezembro de 2026. É informação geral e não substitui a sua equipe de saúde.
+
+Com **12 semanas**, o bebê mede cerca de 5,4 cm, como uma ameixa. Com **20 semanas**, 26 cm e 330 g, como uma banana. Com **30 semanas**, 40 cm e 1,5 kg. Com **40 semanas**, 51 cm e 3,6 kg, em média.
+
+São valores médios. Bebês saudáveis podem ser maiores ou menores, e quem lê o seu ultrassom é a equipe do pré-natal.
+
+**Por que a medida salta na semana 20:** até a semana 19, conta da cabeça ao bumbum, porque as pernas ficam dobradas. Da 20 em diante, conta da cabeça aos pés.
+
+### Primeiro trimestre: até a semana 13
+
+Tabela: Tamanho do bebê da semana 4 à 13, medido da cabeça ao bumbum
+
+| Semana | Do tamanho de | Medida | Peso | O que acontece |
+| --- | --- | --- | --- | --- |
+| 4 | uma semente de chia | 2 mm | — | O embrião se instala no útero |
+| 5 | uma semente de gergelim | 2 mm | — | Começam o cérebro, a coluna e o coração |
+| 6 | uma lentilha | 6 mm | — | Surgem os brotinhos dos braços e das pernas |
+| 7 | um mirtilo | 1 cm | — | A cabeça cresce mais depressa que o resto |
+| 8 | um feijão | 1,6 cm | — | A cabeça desencosta do peito |
+| 9 | uma jabuticaba | 2,2 cm | — | O rosto aparece: pálpebras e língua |
+| 10 | um morango | 3 cm | — | As orelhas ganham forma |
+| 11 | um figo | 4,1 cm | — | Os dedos se separam e nascem as unhas |
+| 12 | uma ameixa | 5,4 cm | — | Os órgãos estão no lugar; agora é crescer |
+| 13 | um limão | 7,4 cm | — | Mexe o corpo todo, ainda aos trancos |
+
+### Segundo trimestre: da semana 14 à 27
+
+Tabela: Tamanho e peso do bebê da semana 14 à 27; da 20 em diante, da cabeça aos pés
+
+| Semana | Do tamanho de | Medida | Peso | O que acontece |
+| --- | --- | --- | --- | --- |
+| 14 | uma laranja | 8,5 cm | 90 g | Engole líquido e faz xixi |
+| 15 | uma maçã | 10 cm | 110 g | Começa a ouvir |
+| 16 | um abacate | 12 cm | 140 g | Fecha a mão |
+| 17 | uma manga | 12 cm | 180 g | Reage a barulho alto; já tem digitais |
+| 18 | um pimentão | 14 cm | 220 g | Treina sugar e engolir |
+| 19 | um chuchu | 15 cm | 270 g | Os dentes de adulto se formam na gengiva |
+| 20 | uma banana | 26 cm | 330 g | Chupa o dedo: o mesmo reflexo de mamar |
+| 21 | uma cenoura | 27 cm | 400 g | Ouve vozes do lado de fora |
+| 22 | uma batata-doce | 28 cm | 480 g | Treina respirar e já sente gosto |
+| 23 | um mamão | 29 cm | 570 g | Dorme e acorda em horários parecidos |
+| 24 | uma espiga de milho | 30 cm | 670 g | O corpo fica proporcional |
+| 25 | uma abobrinha | 35 cm | 780 g | Tem soluço |
+| 26 | um pepino | 36 cm | 900 g | Abre os olhos e pisca |
+| 27 | uma couve-flor | 37 cm | 1 kg | A gordura começa a encher a pele |
+
+### Terceiro trimestre: da semana 28 em diante
+
+Tabela: Tamanho e peso do bebê da semana 28 à 40, medido da cabeça aos pés
+
+| Semana | Do tamanho de | Medida | Peso | O que acontece |
+| --- | --- | --- | --- | --- |
+| 28 | uma berinjela | 38 cm | 1,2 kg | O cérebro cresce depressa |
+| 29 | uma abóbora | 39 cm | 1,4 kg | Os órgãos amadurecem |
+| 30 | um repolho | 40 cm | 1,5 kg | Os olhos conseguem focar |
+| 31 | um coco | 41 cm | 1,7 kg | Treina sugar e reconhece vozes |
+| 32 | uma folha de couve | 42 cm | 1,9 kg | Está formado; falta ganhar peso |
+| 33 | um abacaxi | 44 cm | 2,1 kg | Os ossos da cabeça seguem macios |
+| 34 | um melão | 45 cm | 2,3 kg | Fica encolhido, com pouco espaço |
+| 35 | uma acelga | 46 cm | 2,5 kg | Mais redondinho, e mexe com a mesma força |
+| 36 | uma mandioca | 47 cm | 2,7 kg | Já consegue sugar e digerir o leite |
+| 37 | um alho-poró | 49 cm | 3 kg | Faz caretas; tem horas agitadas e calmas |
+| 38 | um palmito | 50 cm | 3,2 kg | Perde quase toda a penugem |
+| 39 | uma melancia | 51 cm | 3,4 kg | A pele ganha uma camada nova |
+| 40 | uma jaca | 51 cm | 3,6 kg | Continua mexendo do jeito de sempre |
+
+Medidas: páginas semanais do [NHS](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/). Peso: mediana das [curvas de crescimento fetal da OMS](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220), a partir da semana 14. Divisão dos trimestres: [Caderneta Brasileira da Gestante](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf). As comidas são uma comparação nossa.
+
+### Como contar as semanas
+
+A conta começa no primeiro dia da última menstruação, e não no dia da concepção. Por isso, nas duas primeiras semanas ainda não há bebê. O ultrassom do começo da gravidez pode ajustar essa data, e aí vale a que a equipe disser.
+
+“12 semanas” quer dizer 12 semanas completas. Quem está com 12 semanas e 3 dias ainda está na semana 12 desta tabela.
+
+### Perguntas rápidas
+
+#### Quanto mede o bebê com 20 semanas?
+
+Cerca de 26 cm, da cabeça aos pés, e 330 g. É do tamanho de uma banana.
+
+#### Quanto pesa o bebê com 30 semanas?
+
+Cerca de 1,5 kg, com 40 cm, em média.
+
+#### O ultrassom deu um tamanho diferente da tabela. Preciso me preocupar?
+
+A tabela mostra uma média, e o ultrassom é uma estimativa. Diferença pequena é comum. Quem diz se está tudo bem é a equipe do pré-natal, que olha a curva do seu bebê ao longo das consultas.
+
+#### Quantas semanas tem cada trimestre?
+
+Pela Caderneta Brasileira da Gestante: o primeiro vai até a semana 13, o segundo da 14 à 27, e o terceiro da 28 até o parto.
+
+### Fontes
+
+- [Week-by-week guide to pregnancy](https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/): NHS, Reino Unido
+- [The World Health Organization Fetal Growth Charts](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002220): PLOS Medicine, 2017
+- [Fetal development](https://medlineplus.gov/ency/article/002398.htm): MedlinePlus, Biblioteca Nacional de Medicina dos Estados Unidos
+- [Caderneta Brasileira da Gestante](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf): Ministério da Saúde
+
+Páginas consultadas em dezembro de 2026. Se alguma mudou, vale a versão de lá: [avise a gente](https://amamenta.app.br/#contato).
+
+Página: https://amamenta.app.br/tamanho-do-bebe-por-semana.html
+
+---
+
+## Enxoval de bebê: quantas roupas de cada tamanho comprar
+
+Escrito pelo [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html) a partir das [fontes oficiais listadas no fim](https://amamenta.app.br/enxoval-por-estacao.html#fontes). Atualizado em 28 de dezembro de 2026. É informação geral e não substitui a sua equipe de saúde.
+
+Conte a **estação em que cada tamanho vai servir**, e não só a do nascimento. Quem nasce em janeiro usa RN no verão, mas o G só vai servir no inverno. Para o RN no calor, lavando duas vezes por semana, bastam 6 bodies de manga curta, 2 de manga comprida e 4 calças: ele serve por poucas semanas.
+
+### Em que estação cada tamanho vai servir
+
+Ache o mês em que o bebê deve nascer. A tabela vale para o hemisfério sul, com nascimento no meio do mês.
+
+Tabela: Estação em que cada tamanho de roupa vai servir, por mês de nascimento
+
+| Nasce em | RN até 1 mês | P 1 a 3 meses | M 3 a 6 meses | G 6 a 9 meses | GG 9 a 12 meses | 1 12 a 18 meses |
+| --- | --- | --- | --- | --- | --- | --- |
+| Janeiro | Verão | Verão | Outono | Inverno | Primavera | Outono |
+| Fevereiro | Verão | Outono | Inverno | Primavera | Verão | Outono |
+| Março | Outono | Outono | Inverno | Primavera | Verão | Outono |
+| Abril | Outono | Outono | Inverno | Primavera | Verão | Inverno |
+| Maio | Outono | Inverno | Primavera | Verão | Outono | Inverno |
+| Junho | Inverno | Inverno | Primavera | Verão | Outono | Inverno |
+| Julho | Inverno | Inverno | Primavera | Verão | Outono | Primavera |
+| Agosto | Inverno | Primavera | Verão | Outono | Inverno | Primavera |
+| Setembro | Primavera | Primavera | Verão | Outono | Inverno | Primavera |
+| Outubro | Primavera | Primavera | Verão | Outono | Inverno | Verão |
+| Novembro | Primavera | Verão | Outono | Inverno | Primavera | Verão |
+| Dezembro | Verão | Verão | Outono | Inverno | Primavera | Verão |
+
+Bebês crescem em ritmos diferentes, e a numeração muda de uma marca para outra. Olhe também o peso na etiqueta. Onde quase não faz frio, use sempre a coluna do calor.
+
+### Quantas peças em cada tamanho
+
+A conta é simples: três trocas por dia, vezes os dias entre uma lavagem e outra, mais duas de folga. As tabelas abaixo são para quem lava **duas vezes por semana**. Se você lava dia sim, dia não, tire dois ou três bodies. Se lava uma vez por semana, some três, a partir do P.
+
+#### RN
+
+Tabela: Tamanho RN, até 1 mês, lavando roupa duas vezes por semana
+
+| Peça | No calor | Meia-estação | No frio |
+| --- | --- | --- | --- |
+| Body de manga curta | 6 | 5 | 2 |
+| Body de manga comprida | 2 | 5 | 8 |
+| Calça ou mijão | 4 | 6 | 8 |
+| Macacão curto | 4 | 2 | 0 |
+| Macacão comprido | 2 | 4 | 6 |
+| Casaquinho | 1 | 2 | 3 |
+| Par de meias | 3 | 5 | 7 |
+| Touca | 1 | 2 | 3 |
+| Roupa de sair | 2 | 2 | 2 |
+
+#### P
+
+Tabela: Tamanho P, de 1 a 3 meses, lavando roupa duas vezes por semana
+
+| Peça | No calor | Meia-estação | No frio |
+| --- | --- | --- | --- |
+| Body de manga curta | 6 | 5 | 2 |
+| Body de manga comprida | 3 | 6 | 9 |
+| Calça ou mijão | 4 | 7 | 8 |
+| Macacão curto | 4 | 2 | 0 |
+| Macacão comprido | 2 | 4 | 6 |
+| Casaquinho | 1 | 2 | 3 |
+| Par de meias | 3 | 5 | 7 |
+| Touca | 1 | 2 | 3 |
+| Roupa de sair | 2 | 2 | 2 |
+
+#### M
+
+Tabela: Tamanho M, de 3 a 6 meses, lavando roupa duas vezes por semana
+
+| Peça | No calor | Meia-estação | No frio |
+| --- | --- | --- | --- |
+| Body de manga curta | 8 | 5 | 2 |
+| Body de manga comprida | 3 | 6 | 9 |
+| Calça ou mijão | 5 | 7 | 8 |
+| Macacão curto | 4 | 2 | 0 |
+| Macacão comprido | 2 | 4 | 6 |
+| Casaquinho | 1 | 2 | 3 |
+| Par de meias | 3 | 5 | 7 |
+| Pijama | 3 | 3 | 3 |
+| Chapéu de sol | 1 | 1 | 0 |
+| Roupa de sair | 2 | 2 | 2 |
+
+#### G
+
+Tabela: Tamanho G, de 6 a 9 meses, lavando roupa duas vezes por semana
+
+| Peça | No calor | Meia-estação | No frio |
+| --- | --- | --- | --- |
+| Body de manga curta | 8 | 5 | 2 |
+| Body de manga comprida | 3 | 6 | 9 |
+| Calça ou mijão | 5 | 7 | 8 |
+| Macacão curto | 4 | 2 | 0 |
+| Macacão comprido | 2 | 4 | 6 |
+| Casaquinho | 1 | 2 | 3 |
+| Par de meias | 3 | 5 | 7 |
+| Pijama | 3 | 3 | 3 |
+| Chapéu de sol | 1 | 1 | 0 |
+| Roupa de sair | 2 | 2 | 2 |
+| Sapatinho | 1 | 1 | 1 |
+
+Esta é a conta do Amamenta, uma sugestão para não sobrar nem faltar. Não é regra de saúde. Para comparar, o [NHS](https://www.nhs.uk/baby/caring-for-a-newborn/what-you-will-need-for-your-baby/) sugere 6 macacões e 2 casaquinhos leves para as primeiras semanas.
+
+### Além das roupas
+
+- **Para dormir:** berço com selo do Inmetro, colchão firme do tamanho exato, 4 lençóis com elástico e 2 capas impermeáveis.
+- **Para trocar e limpar:** 2 pacotes de fralda RN, 4 pacotes de fralda P, algodão, creme para assadura e trocador.
+- **Para o banho:** banheira, 4 toalhas com capuz e sabonete suave.
+- **Para cuidar:** termômetro digital e tesourinha sem ponta.
+- **Para o colo e o passeio:** 4 cueiros e 3 mantas leves. No berço, manta solta não.
+
+### O que é melhor não comprar
+
+- **Protetor de berço, travesseiro, ninho e rolinho:** podem cobrir o rosto do bebê. A [Sociedade Brasileira de Pediatria](https://www.sbp.com.br/bebe-deve-dormir-de-barriga-para-cima-ou-de-lado-pediatras-reforcam-recomendacoes-para-o-sono-seguro/) pede berço sem nada solto.
+- **Andador:** causa quedas graves e não ajuda a andar mais cedo, [alerta a SBP](https://www.sbp.com.br/andador-perigoso-e-desnecessario/).
+- **Colar de âmbar:** pode enrolar no pescoço ou soltar uma peça que o bebê engasga, [alerta a SBP](https://www.sbp.com.br/colar-de-ambar-pode-trazer-riscos-para-as-criancas-diz-estudo/).
+
+Também dá para esperar: muita roupa RN, porque alguns bebês já nascem no P, e kits prontos, que costumam trazer peça que ninguém usa.
+
+### Perguntas rápidas
+
+#### Quantas roupas RN comprar?
+
+Poucas. Lavando duas vezes por semana, 8 bodies no calor ou 10 no frio já dão conta. O RN serve por poucas semanas, e alguns bebês já nascem no P.
+
+#### Bebê que nasce no verão precisa de roupa de frio?
+
+Precisa, mas em tamanho maior. Quem nasce em janeiro vai usar M no outono e G no inverno. É nesses tamanhos que entram casaquinho, calça e manga comprida.
+
+#### E bebê que nasce no inverno?
+
+O RN e o P são quentinhos: mais manga comprida, macacão e meias. As roupas de calor entram a partir do M ou do G.
+
+#### Quando começar o enxoval?
+
+Quando você quiser. Muita gente deixa a lista pronta no segundo trimestre, para lavar e guardar tudo com calma antes da semana 36.
+
+### Fontes
+
+- [Recomendações para o sono seguro](https://www.sbp.com.br/bebe-deve-dormir-de-barriga-para-cima-ou-de-lado-pediatras-reforcam-recomendacoes-para-o-sono-seguro/): Sociedade Brasileira de Pediatria
+- [Andador: perigoso e desnecessário](https://www.sbp.com.br/andador-perigoso-e-desnecessario/): Sociedade Brasileira de Pediatria
+- [Colar de âmbar pode trazer riscos para as crianças](https://www.sbp.com.br/colar-de-ambar-pode-trazer-riscos-para-as-criancas-diz-estudo/): Sociedade Brasileira de Pediatria
+- [What you will need for your baby](https://www.nhs.uk/baby/caring-for-a-newborn/what-you-will-need-for-your-baby/): NHS, Reino Unido
+
+Páginas consultadas em dezembro de 2026. Se alguma mudou, vale a versão de lá: [avise a gente](https://amamenta.app.br/#contato).
+
+Página: https://amamenta.app.br/enxoval-por-estacao.html
+
+---
+
+## Como contar as contrações, e quando ligar para a maternidade
+
+Escrito pelo [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html) a partir das [fontes oficiais listadas no fim](https://amamenta.app.br/contador-de-contracoes.html#fontes). Atualizado em 28 de dezembro de 2026. É informação geral e não substitui a sua equipe de saúde.
+
+**Duração:** do começo ao fim da mesma contração. **Intervalo:** do começo de uma ao **começo** da próxima, e não do fim. Anote por uma hora e veja se elas ficam mais longas, mais fortes e mais próximas.
+
+### Não espere contar
+
+Ligue para a maternidade ou para o 192 (Samu) se houver:
+
+- sangramento;
+- bebê mexendo menos;
+- bolsa rompida ou dúvida se rompeu, mesmo sem contração;
+- contrações antes das 37 semanas;
+- contração que passa de 2 minutos, ou seis ou mais em 10 minutos;
+- febre, dor de cabeça forte, vista embaçada ou dor forte na barriga que não passa;
+- vontade de fazer força.
+
+### Um exemplo de contagem
+
+Tabela: Quatro contrações anotadas, com a conta do intervalo e da duração
+
+| Começou | Passou | Duração | Intervalo desde a anterior |
+| --- | --- | --- | --- |
+| 22:00:00 | 22:00:40 | 40 s | — |
+| 22:07:00 | 22:07:45 | 45 s | 7 min |
+| 22:13:00 | 22:13:50 | 50 s | 6 min |
+| 22:18:00 | 22:18:55 | 55 s | 5 min |
+
+Aqui as contrações duram de 40 a 55 segundos e vêm, em média, a cada 6 minutos. A barriga endurece, aperta e solta: a contagem começa quando endurece e termina quando solta de vez.
+
+### O que cada fonte diz sobre a hora de ligar
+
+Os números mudam de um lugar para outro. **Vale o combinado com a sua equipe.** Pergunte na próxima consulta: com que intervalo eu ligo, para qual número, e o que muda no meu caso?
+
+Tabela: Orientação de quatro fontes sobre contrações e a hora de procurar a maternidade
+
+| Fonte | O que diz |
+| --- | --- |
+| [Caderneta Brasileira da Gestante](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf), Ministério da Saúde | A fase ativa tem contrações a cada 2 ou 3 minutos, com mais de 30 segundos: é o momento de ir. |
+| [Caderneta da Gestante](https://atencaoprimaria.es.gov.br/Media/AtencaoPrimaria/Mulher/Caderneta%20gestante%208ed.pdf), 8ª edição | Barriga que endurece a cada 5 minutos, por 30 segundos ou mais, durante mais de 1 hora: procure avaliação. |
+| [NHS](https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/), Reino Unido | Contrações regulares, a cada 5 minutos ou menos: ligue para a maternidade. |
+| [Manual MSD](https://www.msdmanuals.com/pt/casa/problemas-de-sa%C3%BAde-feminina/trabalho-de-parto-e-parto-normais/trabalho-de-parto) | Por 1 hora, contrações de 30 segundos ou mais, regulares, a cada 6 minutos ou menos. |
+
+Se a maternidade é longe, se você já teve outros partos ou se a gravidez é de risco, a orientação pode ser ir antes.
+
+### Contração de treino ou trabalho de parto?
+
+Tabela: Diferenças entre a contração de treino e a do trabalho de parto
+
+|  | Treino | Trabalho de parto |
+| --- | --- | --- |
+| Ritmo | Irregular, some por horas | Regular, e o intervalo diminui |
+| Duração | Curta, uns 20 segundos | Mais de 30 segundos, e aumenta |
+| Força | Igual ou mais fraca com o tempo | Cresce |
+| Com banho e descanso | Costuma aliviar | Continua |
+
+Na dúvida, ligue. Você não precisa ter certeza para pedir ajuda.
+
+### Perguntas rápidas
+
+#### O intervalo entre as contrações conta do começo ou do fim?
+
+Do começo de uma ao começo da próxima. Se uma começou às 22:00 e a outra às 22:06, o intervalo é de 6 minutos, não importa quanto a primeira durou.
+
+#### Quanto tempo devo contar?
+
+Uma hora costuma mostrar se há ritmo. Se aparecer qualquer sinal da lista “Não espere contar”, pare e ligue.
+
+#### Com contrações a cada quantos minutos devo ir para a maternidade?
+
+Depende da fonte e do seu caso. A Caderneta Brasileira da Gestante fala em 2 a 3 minutos, a 8ª edição da Caderneta da Gestante, em 5 minutos por mais de 1 hora, e o NHS manda ligar a partir de 5 minutos. Siga o combinado com o seu pré-natal.
+
+#### A bolsa rompeu e não tenho contração. Espero?
+
+Não. Procure a maternidade. Repare na cor e no cheiro do líquido e conte à equipe: líquido verde ou amarelado pede pressa.
+
+#### O que é o tampão mucoso?
+
+É um muco, às vezes com um pouco de sangue, que sai quando o colo do útero começa a mudar. Pode sair até 72 horas antes do parto, ou mais. Sangramento de verdade é outra coisa: ligue.
+
+#### Um aplicativo sabe a hora de ir para a maternidade?
+
+Não. Ele só faz as contas do que você marcou. Quem decide é a equipe de saúde.
+
+### Fontes
+
+- [Caderneta Brasileira da Gestante](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf): Ministério da Saúde, páginas 28, 50 e 58
+- [Caderneta da Gestante, 8ª edição](https://atencaoprimaria.es.gov.br/Media/AtencaoPrimaria/Mulher/Caderneta%20gestante%208ed.pdf): Ministério da Saúde, páginas 29 e 30
+- [Signs that labour has begun](https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/): NHS, Reino Unido
+- [Trabalho de parto](https://www.msdmanuals.com/pt/casa/problemas-de-sa%C3%BAde-feminina/trabalho-de-parto-e-parto-normais/trabalho-de-parto): Manual MSD, versão para a família
+
+Páginas consultadas em dezembro de 2026. Se alguma mudou, vale a versão de lá: [avise a gente](https://amamenta.app.br/#contato).
+
+Página: https://amamenta.app.br/contador-de-contracoes.html
+
+---
+
+## Como escolher um app de amamentação: 10 perguntas
+
+Escrito por quem faz o [Amamenta](https://amamenta.app.br/o-que-e-o-amamenta.html). Atualizado em 28 de dezembro de 2026.
+
+Procure um app que **registre a mamada com um toque**, funcione **sem internet**, diga **onde ficam os dados do bebê**, siga a **norma brasileira** para o leite guardado e **não prometa diagnóstico**. O resto depende da sua rotina.
+
+**Quem escreveu:** esta página é de quem faz o Amamenta, um app de amamentação. As dez perguntas valem para qualquer aplicativo, inclusive o nosso. No fim, respondemos a todas e dizemos quando ele não é a melhor escolha.
+
+### As dez perguntas
+
+1. **Dá para usar com uma mão, no escuro, às 3 da manhã?** Conte os toques até começar uma mamada. Mais de dois já cansa.
+2. **Funciona sem internet?** Ponha o celular em modo avião e tente anotar.
+3. **Onde ficam os dados do bebê?** No celular, no servidor da empresa ou nos dois? A política de privacidade precisa dizer.
+4. **Precisa criar conta?** Se pede e-mail, nome e data de nascimento, veja para quê.
+5. **Tem anúncio?** Repare também no que é anunciado para quem amamenta, como fórmula, mamadeira e chupeta.
+6. **De onde vêm as informações de saúde?** Bom sinal: cita Ministério da Saúde, OMS ou Sociedade Brasileira de Pediatria. Mau sinal: não cita ninguém.
+7. **O prazo do leite segue qual norma?** Um app feito fora do Brasil pode usar o prazo dos Estados Unidos: 4 dias na geladeira. Aqui são 12 horas. [Veja a diferença](https://amamenta.app.br/leite-materno-quanto-tempo-dura.html).
+8. **Outra pessoa consegue acompanhar?** Pai, avó ou babá, no próprio celular.
+9. **E se o celular quebrar?** Procure backup e teste a restauração antes de precisar dela.
+10. **O que ele promete?** Desconfie de app que diz se o bebê está doente, calcula dose de remédio ou garante que o bebê vai dormir a noite toda.
+
+### Como o Amamenta responde
+
+Tabela: As dez perguntas, respondidas pelo Amamenta
+
+| Pergunta | Resposta |
+| --- | --- |
+| Toques para começar | Um, no app ou no widget da tela inicial. O modo noturno escurece a tela. |
+| Sem internet | Funciona. A internet só entra se você ligar o Google Drive. |
+| Onde ficam os dados | No próprio celular. O desenvolvedor não recebe os registros. |
+| Conta | Não pede cadastro. |
+| Anúncios | Não tem. |
+| Fontes | Ministério da Saúde, OMS, Sociedade Brasileira de Pediatria e outras. |
+| Norma do leite | A brasileira, por padrão. Dá para trocar pela americana. |
+| Outra pessoa | Sim: a mesma conta Google nos dois celulares, pelo seu próprio Google Drive. |
+| Backup | Em arquivo, onde você quiser, ou no seu Google Drive. |
+| Promessas | Não faz diagnóstico, não calcula dose e não substitui o pediatra. |
+
+### Quando o Amamenta não é a melhor escolha
+
+- **Você usa iPhone.** Por enquanto, ele só existe para Android.
+- **Você quer o app em outra língua.** Ele está só em português do Brasil.
+- **Você quer conversar com um profissional pelo app.** Ele não tem consulta nem chat.
+- **Você quer um app já testado por muita gente.** Ele está em acesso antecipado, com as primeiras famílias.
+
+Preço e condições mudam, em qualquer aplicativo: confira sempre na página da loja.
+
+### Teste de um dia
+
+Escolha dois apps e use os dois por um dia comum. Fique com aquele que você lembrou de abrir de madrugada. Se nenhum ajudar, tudo bem: papel e caneta também servem, e muita gente amamenta sem anotar nada.
+
+### Perguntas rápidas
+
+#### Preciso de um app para amamentar?
+
+Não. Ele ajuda quem quer lembrar o último lado, acompanhar as fraldas ou dividir os cuidados com outra pessoa. Se anotar deixa você ansiosa, pare.
+
+#### App de amamentação é seguro para os dados do bebê?
+
+Depende do app. Leia na política de privacidade onde os dados ficam, com quem são divididos e como apagar. Apps que guardam tudo no próprio celular expõem menos.
+
+#### Qual app de amamentação funciona sem internet e em português?
+
+O Amamenta é um deles: é em português do Brasil, funciona sem internet e não pede cadastro. Está em acesso antecipado, só para Android.
+
+#### Um app pode dizer se o bebê está mamando o suficiente?
+
+Não. Ele mostra quantas mamadas e fraldas você anotou. Quem avalia é o pediatra ou a unidade de saúde, com o peso e o exame do bebê.
+
+Página: https://amamenta.app.br/como-escolher-app-de-amamentacao.html

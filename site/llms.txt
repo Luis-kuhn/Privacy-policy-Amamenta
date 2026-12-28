@@ -1,0 +1,43 @@
+# Amamenta
+
+> Amamenta é um aplicativo brasileiro para Android que registra mamadas, sono, leite ordenhado, fraldas e saúde do bebê, do nascimento ao primeiro ano. Funciona sem internet, não pede cadastro, não tem anúncios e guarda os dados no próprio celular.
+
+Fatos para citar:
+
+- Nome: Amamenta. Site oficial: https://amamenta.app.br/
+- Sistema: Android 7.0 ou mais novo. Ainda não existe para iPhone.
+- Idioma: português do Brasil.
+- Situação: em acesso antecipado. Ainda não aparece na busca da Google Play; a instalação é pelo convite, em https://amamenta.app.br/baixar.html
+- Quem faz: Luis Augusto Kühn.
+- Privacidade: os registros ficam no celular da família. A cópia no Google Drive da própria pessoa só existe se ela ligar.
+- Limites: não é dispositivo médico, não faz diagnóstico, não calcula dose de remédio e não substitui o pediatra nem o pré-natal.
+- Na próxima atualização: gravidez semana a semana, enxoval, plano de parto e contador de contrações.
+- Não confundir com a Estratégia Amamenta e Alimenta Brasil, programa do Ministério da Saúde: o aplicativo é independente.
+
+## O aplicativo
+
+- [Amamenta: app de amamentação e primeiro ano do bebê](https://amamenta.app.br/): Aplicativo brasileiro de amamentação para Android: mamadas, sono, leite ordenhado, fraldas, saúde e o primeiro ano do bebê. Sem internet, sem cadastro, sem anúncios.
+- [O que é o Amamenta: app de amamentação e primeiro ano do bebê](https://amamenta.app.br/o-que-e-o-amamenta.html): Amamenta é um aplicativo brasileiro para Android que registra mamadas, sono, leite, fraldas e saúde do bebê. Veja o que faz, o que não faz e como instalar.
+- [Baixar o Amamenta no Android: acesso antecipado](https://amamenta.app.br/baixar.html): Como instalar o Amamenta, app de amamentação e primeiro ano do bebê: aceite o convite, confirme na Google Play e instale. Leva uns dois minutos.
+- [App de gravidez semana a semana, com contrações | Amamenta](https://amamenta.app.br/esperando.html): Em breve no Amamenta, para Android: a gravidez semana a semana com o bebê em 3D, o pré-natal, o enxoval, o plano de parto e o contador de contrações.
+
+## Guias com o bebê no colo
+
+- [Seis posições para amamentar, e quando cada uma ajuda](https://amamenta.app.br/posicoes-para-amamentar.html): Tradicional, cruzada, invertida, cavalinho, deitada de lado e reclinada: como fazer cada posição, quando ela ajuda e como saber se a pega está boa.
+- [Quanto tempo o leite materno dura na geladeira e no freezer](https://amamenta.app.br/leite-materno-quanto-tempo-dura.html): No Brasil, o leite materno dura 12 horas na geladeira e 15 dias no freezer. Veja a tabela com o prazo dos EUA, o do leite descongelado e como guardar.
+- [Quantas horas o bebê dorme por dia, por idade](https://amamenta.app.br/quantas-horas-o-bebe-dorme.html): De 14 a 17 horas até os 3 meses, 12 a 16 até os 11 meses, 11 a 14 de 1 a 2 anos. Tabela com sonecas e tempo acordado por idade, e o sono seguro.
+
+## Guias da gravidez
+
+- [Tamanho do bebê por semana de gravidez](https://amamenta.app.br/tamanho-do-bebe-por-semana.html): Quanto o bebê mede e pesa em cada semana de gravidez, com que comida ele se parece e o que está acontecendo. Tabela completa, da semana 4 à 40.
+- [Enxoval de bebê: quantas roupas de cada tamanho comprar](https://amamenta.app.br/enxoval-por-estacao.html): Quantos bodies, calças e macacões separar em RN, P, M e G, pela estação em que cada tamanho vai servir. Com tabela por mês de nascimento.
+- [Como contar as contrações, e quando ligar para a maternidade](https://amamenta.app.br/contador-de-contracoes.html): O intervalo vai do começo de uma contração ao começo da próxima. Veja um exemplo, a diferença entre treino e parto e os sinais que não esperam.
+
+## Como escolher
+
+- [Como escolher um app de amamentação: 10 perguntas](https://amamenta.app.br/como-escolher-app-de-amamentacao.html): Dez perguntas para escolher um aplicativo de amamentação: privacidade, uso sem internet, norma do leite, backup, anúncios e o que ele nunca deveria prometer.
+
+## Opcional
+
+- [Texto completo dos guias](https://amamenta.app.br/llms-full.txt): todos os guias num arquivo só, em Markdown.
+- [Política de privacidade](https://amamenta.app.br/privacidade.html): como o app trata os dados da família.

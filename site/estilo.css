@@ -429,3 +429,94 @@ html, body { overflow-x: clip; }
 @media (max-width: 460px) { .topo nav .selo { display: none; } .topo nav a:not(.selo) { padding: 10px 0; } }
 .chamada-final h2 { text-wrap: balance; }
 .par + .destaque { margin-top: 56px; border-top: 0; }
+
+/* Guias: páginas de texto, com resposta curta, tabela e fontes */
+.artigo { padding-bottom: 24px; }
+.artigo > * { max-width: 720px; margin-left: auto; margin-right: auto; }
+.artigo > .largo { max-width: none; }
+.migalhas { font-size: 15px; color: var(--suave); margin-top: 8px; }
+.migalhas ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 0; padding: 0; }
+.migalhas li + li::before { content: "›"; margin-right: 8px; }
+.artigo h1 { font-size: clamp(32px, 5.4vw, 48px); margin-top: 18px; margin-bottom: 10px; text-wrap: balance; }
+.artigo h2 { font-size: clamp(25px, 3.6vw, 32px); margin-top: 52px; margin-bottom: 12px; text-wrap: balance; }
+.artigo h3 { font-size: 21px; margin-top: 28px; margin-bottom: 6px; }
+.artigo > p, .artigo > ul, .artigo > ol { margin-top: 12px; margin-bottom: 12px; }
+.artigo li { margin: 6px 0; }
+.artigo [id] { scroll-margin-top: 20px; }
+.assinatura { font-size: 15px; color: var(--suave); }
+.resposta { background: var(--salvia-lavagem); color: var(--salvia-tinta); border-radius: 20px; padding: 22px 26px; margin-top: 22px; margin-bottom: 28px; font-size: 20px; line-height: 1.55; }
+.resposta p { margin: 0; }
+.resposta p + p { margin-top: 10px; }
+.resposta a { color: inherit; }
+.tabela { margin-top: 20px; margin-bottom: 20px; border: 1px solid var(--borda); border-radius: 20px; background: var(--superficie); overflow-x: auto; }
+.tabela table { width: 100%; border-collapse: collapse; font-size: 17px; line-height: 1.45; }
+.tabela caption { text-align: left; padding: 16px 20px 6px; font-size: 15px; color: var(--suave); }
+.tabela th, .tabela td { text-align: left; vertical-align: top; padding: 12px 20px; border-top: 1px solid var(--borda); }
+.tabela thead th { font-size: 15px; color: var(--suave); white-space: nowrap; }
+.tabela tbody th { font-weight: 700; }
+.tabela .numero-certo { white-space: nowrap; }
+.nota { font-size: 16px; line-height: 1.55; color: var(--suave); }
+.sinais { background: var(--terracota-lavagem); color: var(--terracota-tinta); border-radius: 20px; padding: 22px 26px; margin-top: 28px; margin-bottom: 28px; }
+.sinais h2, .sinais h3 { margin: 0 0 8px; font-size: 23px; }
+.sinais p { margin: 8px 0 0; }
+.sinais ul { margin: 8px 0 0; padding-left: 22px; }
+.sinais a { color: inherit; font-weight: 700; }
+.no-app { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: center; background: var(--superficie); border: 1px solid var(--borda); border-radius: 24px; padding: 28px 32px; margin-top: 56px; margin-bottom: 24px; }
+.artigo > .no-app { max-width: 820px; }
+.no-app .celular { width: 200px; border-radius: 30px; padding: 7px; }
+.no-app .celular img { border-radius: 23px; }
+.no-app h2 { margin: 0 0 10px; font-size: 26px; }
+.no-app p { margin: 0 0 14px; }
+.fontes { font-size: 16px; }
+.fontes li { margin: 8px 0; }
+.leia { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.leia li { margin: 0; }
+.leia a { display: block; height: 100%; background: var(--superficie); border: 1px solid var(--borda); border-radius: 18px; padding: 18px 20px; text-decoration: none; color: var(--texto); }
+.leia a:hover { border-color: var(--acao); }
+.leia strong { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.3; color: var(--acao); }
+.leia span { display: block; margin-top: 6px; font-size: 16px; line-height: 1.5; color: var(--suave); }
+.artigo .jeitos { margin-top: 28px; }
+.artigo .jeitos li { margin: 0; }
+.artigo .perguntas { margin-top: 52px; }
+.artigo .perguntas h2 { margin-top: 0; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tabela { position: relative; }
+.semanas-tabela .fruta { width: 44px; height: 44px; }
+.semanas-tabela td:first-of-type { width: 44px; padding-right: 0; }
+.veja { margin: 18px 0 0; font-weight: 700; }
+.noturno .veja { margin: 18px 0 0; opacity: 1; }
+.noturno .veja a { color: var(--creme); }
+.achar { padding: 40px 0 88px; }
+.achar h1 { font-size: clamp(32px, 6vw, 48px); margin: 0 0 12px; }
+@media (max-width: 760px) {
+  .resposta { padding: 20px; font-size: 19px; }
+  .sinais { padding: 20px; }
+  .tabela table { font-size: 16px; }
+  .tabela th, .tabela td { padding: 11px 6px 11px 14px; }
+  .tabela thead th { font-size: 14px; white-space: normal; }
+  .tabela caption { padding: 14px 14px 4px; }
+  /* Seis colunas não cabem: a primeira fica parada e a borda avisa que tem mais. */
+  #tabela-estacoes { font-size: 15px; }
+  #tabela-estacoes thead th { white-space: nowrap; }
+  #tabela-estacoes tr > :first-child { position: sticky; left: 0; background: var(--superficie); border-right: 1px solid var(--borda); padding-right: 12px; }
+  /* A semana vira um cartão de duas linhas, com a medida sempre à vista. */
+  .semanas-tabela table, .semanas-tabela tbody, .semanas-tabela caption { display: block; }
+  .semanas-tabela thead { display: none; }
+  .semanas-tabela tr { display: grid; grid-template-columns: 34px 48px 1fr auto auto; column-gap: 10px; align-items: baseline; padding: 12px 14px; border-top: 1px solid var(--borda); }
+  .semanas-tabela th, .semanas-tabela td, .semanas-tabela td:first-of-type { padding: 0; border: 0; width: auto; }
+  .semanas-tabela tbody th { font-size: 20px; color: var(--acao); }
+  .semanas-tabela td:nth-child(2) { grid-row: 1 / 3; grid-column: 2; align-self: center; }
+  .semanas-tabela td:nth-child(3) { font-weight: 700; }
+  .semanas-tabela td:nth-child(4), .semanas-tabela td:nth-child(5) { color: var(--suave); }
+  .semanas-tabela td.vazio { visibility: hidden; width: 0; overflow: hidden; }
+  .semanas-tabela td:nth-child(6) { grid-row: 2; grid-column: 3 / 6; color: var(--suave); font-size: 15px; }
+  .no-app { grid-template-columns: 1fr; padding: 24px 20px; }
+  .no-app .celular { justify-self: center; }
+}
+@media (max-width: 460px) { .topo nav { gap: 16px; } }
+@media (max-width: 400px) {
+  .tabela table { font-size: 15px; }
+  .tabela th, .tabela td { padding-left: 12px; padding-right: 4px; hyphens: auto; -webkit-hyphens: auto; }
+  .semanas-tabela tr { column-gap: 7px; grid-template-columns: 26px 44px 1fr auto auto; padding: 12px 10px; }
+  .semanas-tabela th, .semanas-tabela td { padding: 0; }
+}
