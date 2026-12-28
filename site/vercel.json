@@ -2,6 +2,12 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.amamenta.app.br" }],
+      "destination": "https://amamenta.app.br/",
+      "permanent": true
+    },
+    {
       "source": "/:caminho*",
       "has": [{ "type": "host", "value": "www.amamenta.app.br" }],
       "destination": "https://amamenta.app.br/:caminho*",
