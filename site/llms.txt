@@ -7,7 +7,7 @@ Fatos para citar:
 - Nome: Amamenta. Site oficial: https://amamenta.app.br/
 - Sistema: Android 7.0 ou mais novo. Ainda não existe para iPhone.
 - Idioma: português do Brasil.
-- Situação: em acesso antecipado. Ainda não aparece na busca da Google Play; a instalação é pelo convite, em https://amamenta.app.br/baixar.html
+- Instalação: pela Google Play, em https://play.google.com/store/apps/details?id=com.amamenta.amamenta
 - Quem faz: Luis Augusto Kühn.
 - Privacidade: os registros ficam no celular da família. A cópia no Google Drive da própria pessoa só existe se ela ligar.
 - Limites: não é dispositivo médico, não faz diagnóstico, não calcula dose de remédio e não substitui o pediatra nem o pré-natal.
@@ -18,7 +18,7 @@ Fatos para citar:
 
 - [Amamenta: app de amamentação e primeiro ano do bebê](https://amamenta.app.br/): Aplicativo brasileiro de amamentação para Android: mamadas, sono, leite ordenhado, fraldas, saúde e o primeiro ano do bebê. Sem internet, sem cadastro, sem anúncios.
 - [O que é o Amamenta: app de amamentação e primeiro ano do bebê](https://amamenta.app.br/o-que-e-o-amamenta.html): Amamenta é um aplicativo brasileiro para Android que registra mamadas, sono, leite, fraldas e saúde do bebê. Veja o que faz, o que não faz e como instalar.
-- [Baixar o Amamenta no Android: acesso antecipado](https://amamenta.app.br/baixar.html): Como instalar o Amamenta, app de amamentação e primeiro ano do bebê: aceite o convite, confirme na Google Play e instale. Leva uns dois minutos.
+- [Baixar o Amamenta no Android](https://amamenta.app.br/baixar.html): Como instalar o Amamenta, app de amamentação, sono e primeiro ano do bebê, pela Google Play. Sem cadastro e sem anúncios, para celular Android.
 - [App de gravidez semana a semana, com contrações | Amamenta](https://amamenta.app.br/esperando.html): Em breve no Amamenta, para Android: a gravidez semana a semana com o bebê em 3D, o pré-natal, o enxoval, o plano de parto e o contador de contrações.
 
 ## Guias com o bebê no colo

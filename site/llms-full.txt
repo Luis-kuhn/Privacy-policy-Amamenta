@@ -23,8 +23,8 @@ Tabela: Ficha do Amamenta em dezembro de 2026
 | Sistema | Android 7.0 ou mais novo |
 | iPhone | Ainda não |
 | Idioma | Português do Brasil |
-| Situação | Acesso antecipado, pela Google Play |
-| Como instalar | [Pelo convite](https://amamenta.app.br/baixar.html), em uns dois minutos |
+| Situação | Aberto para todos, na Google Play |
+| Como instalar | Pela [Google Play](https://play.google.com/store/apps/details?id=com.amamenta.amamenta), como qualquer app |
 | Funciona sem internet | Sim |
 | Cadastro | Não pede |
 | Anúncios | Não tem |
@@ -84,7 +84,7 @@ Não em servidor do desenvolvedor. Os registros ficam no celular. Se você ligar
 
 #### Por que não encontro o Amamenta na busca da Play Store?
 
-Porque ele ainda está em acesso antecipado. Até abrir para todo mundo, a instalação é pelo convite, no site amamenta.app.br.
+Ele é novo na loja, e a busca ainda mostra primeiro os apps mais antigos. Procure por “Amamenta” ou abra [a página dele na Google Play](https://play.google.com/store/apps/details?id=com.amamenta.amamenta).
 
 #### Duas pessoas podem usar com o mesmo bebê?
 
@@ -784,7 +784,7 @@ Tabela: As dez perguntas, respondidas pelo Amamenta
 - **Você usa iPhone.** Por enquanto, ele só existe para Android.
 - **Você quer o app em outra língua.** Ele está só em português do Brasil.
 - **Você quer conversar com um profissional pelo app.** Ele não tem consulta nem chat.
-- **Você quer um app já testado por muita gente.** Ele está em acesso antecipado, com as primeiras famílias.
+- **Você quer um app já testado por muita gente.** Ele é novo: abriu para todos em dezembro de 2026.
 
 Preço e condições mudam, em qualquer aplicativo: confira sempre na página da loja.
 
@@ -804,7 +804,7 @@ Depende do app. Leia na política de privacidade onde os dados ficam, com quem s
 
 #### Qual app de amamentação funciona sem internet e em português?
 
-O Amamenta é um deles: é em português do Brasil, funciona sem internet e não pede cadastro. Está em acesso antecipado, só para Android.
+O Amamenta é um deles: é em português do Brasil, funciona sem internet e não pede cadastro. Está na Google Play, só para Android.
 
 #### Um app pode dizer se o bebê está mamando o suficiente?
 
