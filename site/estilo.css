@@ -520,3 +520,11 @@ html, body { overflow-x: clip; }
   .semanas-tabela tr { column-gap: 7px; grid-template-columns: 26px 44px 1fr auto auto; padding: 12px 10px; }
   .semanas-tabela th, .semanas-tabela td { padding: 0; }
 }
+
+/* Baixar: os passos para sair do navegador do Instagram (saida.js). */
+.saida { margin: 0 0 32px; padding: 20px; border-radius: 20px; border: 1px solid var(--borda); background: var(--manteiga-lavagem); color: var(--manteiga-tinta); text-align: left; }
+.saida h2 { margin: 0 0 8px; font-size: 24px; }
+.saida p, .convite .saida p { margin: 0; font-size: 18px; color: inherit; }
+.saida ol { margin: 12px 0; padding-left: 24px; font-size: 18px; }
+.saida li { margin: 8px 0; }
+.saida[hidden] { display: none; }

@@ -33,7 +33,24 @@
       <p class="emblema"><span aria-hidden="true">✦</span> Já está na Google Play</p>
       <h1>Baixe o Amamenta</h1>
       <p>Mamadas, sono, leite, fraldas e saúde do bebê no mesmo lugar, do primeiro dia ao primeiro ano.</p>
-      <p><a class="selo selo-grande" href="https://play.google.com/store/apps/details?id=com.amamenta.amamenta&amp;referrer=utm_source%3Dsite%26utm_medium%3Dorganico%26utm_campaign%3Dbaixar">Baixar no Google Play</a></p>
+      <!-- Dentro do Instagram e parecidos, no Android, a página da Play pula para um
+           endereço intent:// que o navegador deles não abre. saida.js troca o botão
+           por estes passos. -->
+      <div class="saida" id="saida-android" hidden>
+        <h2>Abra no navegador</h2>
+        <p>Daqui de dentro, a Play Store pode não abrir. Faça assim:</p>
+        <ol>
+          <li>Toque nos três pontinhos <b aria-hidden="true">⋮</b> no alto da tela.</li>
+          <li>Escolha abrir no navegador.</li>
+          <li>Toque em <b>Baixar no Google Play</b>.</li>
+        </ol>
+        <p>Ou abra a Play Store e procure por <b>Amamenta</b>.</p>
+      </div>
+      <div class="saida" id="saida-iphone" hidden>
+        <h2>Ainda não tem para iPhone</h2>
+        <p>Por enquanto, o Amamenta só funciona em celular Android.</p>
+      </div>
+      <p id="botao-play"><a class="selo selo-grande" href="https://play.google.com/store/apps/details?id=com.amamenta.amamenta&amp;referrer=utm_source%3Dsite%26utm_medium%3Dorganico%26utm_campaign%3Dbaixar">Baixar no Google Play</a></p>
       <ul class="garantias garantias-baixar">
         <li>Sem anúncios</li>
         <li>Sem cadastro</li>
@@ -61,5 +78,6 @@
     <p>Contato: Luis Augusto Kühn — luiskin2001@gmail.com</p>
   </footer>
 </div>
+<script src="saida.js"></script>
 </body>
 </html>
