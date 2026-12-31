@@ -3,6 +3,18 @@
   "redirects": [
     {
       "source": "/",
+      "has": [{ "type": "host", "value": "baixar.amamenta.app.br" }],
+      "destination": "https://amamenta.app.br/baixar",
+      "permanent": false
+    },
+    {
+      "source": "/:caminho*",
+      "has": [{ "type": "host", "value": "baixar.amamenta.app.br" }],
+      "destination": "https://amamenta.app.br/:caminho*",
+      "permanent": false
+    },
+    {
+      "source": "/",
       "has": [{ "type": "host", "value": "www.amamenta.app.br" }],
       "destination": "https://amamenta.app.br/",
       "permanent": true
@@ -13,6 +25,9 @@
       "destination": "https://amamenta.app.br/:caminho*",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    { "source": "/baixar", "destination": "/baixar.html" }
   ],
   "headers": [
     {
